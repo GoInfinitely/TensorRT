@@ -35,7 +35,7 @@
   <script src="../_static/javascripts/modernizr.js">
   </script>
   <title>
-   Installation — TRTorch 0.0.1 documentation
+   Installation — TRTorch 0.0.2 documentation
   </title>
   <link href="../_static/material.css" rel="stylesheet" type="text/css"/>
   <link href="../_static/pygments.css" rel="stylesheet" type="text/css"/>
@@ -79,7 +79,7 @@
    <nav class="md-header-nav md-grid">
     <div class="md-flex navheader">
      <div class="md-flex__cell md-flex__cell--shrink">
-      <a class="md-header-nav__button md-logo" href="../index.html" title="TRTorch 0.0.1 documentation">
+      <a class="md-header-nav__button md-logo" href="../index.html" title="TRTorch 0.0.2 documentation">
        <i class="md-icon">
         
        </i>
@@ -151,6 +151,9 @@
        <a href="https://nvidia.github.io/TRTorch/" title="master">
         master
        </a>
+       <a href="https://nvidia.github.io/TRTorch/v0.0.2/" title="v0.0.2">
+        v0.0.2
+       </a>
        <a href="https://nvidia.github.io/TRTorch/v0.0.1/" title="v0.0.1">
         v0.0.1
        </a>
@@ -165,7 +168,7 @@
      <ul class="md-tabs__list">
       <li class="md-tabs__item">
        <a class="md-tabs__link" href="../index.html">
-        TRTorch 0.0.1 documentation
+        TRTorch 0.0.2 documentation
        </a>
       </li>
      </ul>
@@ -178,12 +181,12 @@
        <div class="md-sidebar__inner">
         <nav class="md-nav md-nav--primary" data-md-level="0">
          <label class="md-nav__title md-nav__title--site" for="__drawer">
-          <a class="md-nav__button md-logo" href="../index.html" title="TRTorch 0.0.1 documentation">
+          <a class="md-nav__button md-logo" href="../index.html" title="TRTorch 0.0.2 documentation">
            <i class="md-icon">
             
            </i>
           </a>
-          <a href="../index.html" title="TRTorch 0.0.1 documentation">
+          <a href="../index.html" title="TRTorch 0.0.2 documentation">
            TRTorch
           </a>
          </label>
@@ -228,47 +231,57 @@
               <nav class="md-nav">
                <ul class="md-nav__list">
                 <li class="md-nav__item">
-                 <a class="md-nav__link" href="#binary-distribution">
-                  Binary Distribution
-                 </a>
-                </li>
-                <li class="md-nav__item">
-                 <a class="md-nav__link" href="#compiling-from-source">
-                  Compiling From Source
+                 <a class="md-nav__link" href="#dependencies">
+                  Dependencies
                  </a>
                  <nav class="md-nav">
                   <ul class="md-nav__list">
                    <li class="md-nav__item">
-                    <a class="md-nav__link" href="#installing-dependencies">
-                     Installing Dependencies
+                    <a class="md-nav__link" href="#python-package">
+                     Python Package
                     </a>
                    </li>
                    <li class="md-nav__item">
-                    <a class="md-nav__link" href="#building-using-cudnn-tensorrt-tarball-distributions">
-                     <strong>
-                      Building using cuDNN &amp; TensorRT tarball distributions
-                     </strong>
+                    <a class="md-nav__link" href="#binary-distribution">
+                     Binary Distribution
+                    </a>
+                   </li>
+                   <li class="md-nav__item">
+                    <a class="md-nav__link" href="#compiling-from-source">
+                     Compiling From Source
+                    </a>
+                   </li>
+                  </ul>
+                 </nav>
+                </li>
+                <li class="md-nav__item">
+                 <a class="md-nav__link" href="#dependencies-for-compilation">
+                  Dependencies for Compilation
+                 </a>
+                </li>
+                <li class="md-nav__item">
+                 <a class="md-nav__link" href="#building-using-cudnn-tensorrt-tarball-distributions">
+                  <strong>
+                   Building using cuDNN &amp; TensorRT tarball distributions
+                  </strong>
+                 </a>
+                </li>
+                <li class="md-nav__item">
+                 <a class="md-nav__link" href="#building-using-locally-installed-cudnn-tensorrt">
+                  <strong>
+                   Building using locally installed cuDNN &amp; TensorRT
+                  </strong>
+                 </a>
+                 <nav class="md-nav">
+                  <ul class="md-nav__list">
+                   <li class="md-nav__item">
+                    <a class="md-nav__link" href="#building-the-python-package">
+                     Building the Python package
                     </a>
                     <nav class="md-nav">
                      <ul class="md-nav__list">
                       <li class="md-nav__item">
                        <a class="md-nav__link" href="#debug-build">
-                        Debug build
-                       </a>
-                      </li>
-                     </ul>
-                    </nav>
-                   </li>
-                   <li class="md-nav__item">
-                    <a class="md-nav__link" href="#building-using-locally-installed-cudnn-tensorrt">
-                     <strong>
-                      Building using locally installed cuDNN &amp; TensorRT
-                     </strong>
-                    </a>
-                    <nav class="md-nav">
-                     <ul class="md-nav__list">
-                      <li class="md-nav__item">
-                       <a class="md-nav__link" href="#build-from-local-debug">
                         Debug build
                        </a>
                       </li>
@@ -290,13 +303,27 @@
            </nav>
            <ul class="md-nav__list">
             <li class="md-nav__item">
-             <a class="md-nav__link" href="#binary-distribution">
-              Binary Distribution
+             <a class="md-nav__link" href="#dependencies">
+              Dependencies
              </a>
             </li>
             <li class="md-nav__item">
-             <a class="md-nav__link" href="#compiling-from-source">
-              Compiling From Source
+             <a class="md-nav__link" href="#dependencies-for-compilation">
+              Dependencies for Compilation
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="#building-using-cudnn-tensorrt-tarball-distributions">
+              <strong>
+               Building using cuDNN &amp; TensorRT tarball distributions
+              </strong>
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="#building-using-locally-installed-cudnn-tensorrt">
+              <strong>
+               Building using locally installed cuDNN &amp; TensorRT
+              </strong>
              </a>
             </li>
            </ul>
@@ -312,13 +339,23 @@
              </a>
             </li>
             <li class="md-nav__item">
+             <a class="md-nav__link" href="getting_started.html#working-with-torchscript-in-python">
+              Working with TorchScript in Python
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="getting_started.html#compiling-with-trtorch-in-python">
+              Compiling with TRTorch in Python
+             </a>
+            </li>
+            <li class="md-nav__item">
              <a class="md-nav__link" href="getting_started.html#working-with-torchscript-in-c">
               Working with TorchScript in C++
              </a>
             </li>
             <li class="md-nav__item">
-             <a class="md-nav__link" href="getting_started.html#compiling-with-trtorch">
-              Compiling with TRTorch
+             <a class="md-nav__link" href="getting_started.html#compiling-with-trtorch-in-c">
+              Compiling with TRTorch in C++
              </a>
             </li>
             <li class="md-nav__item">
@@ -407,6 +444,77 @@
            </ul>
           </li>
           <li class="md-nav__item">
+           <a class="md-nav__link" href="../contributors/useful_links.html">
+            Useful Links for TRTorch Development
+           </a>
+           <ul class="md-nav__list">
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="../contributors/useful_links.html#tensorrt-available-layers-and-expected-dimensions">
+              TensorRT Available Layers and Expected Dimensions:
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="../contributors/useful_links.html#tensorrt-c-documentation">
+              TensorRT C++ Documentation:
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="../contributors/useful_links.html#tensorrt-python-documentation-sometimes-easier-to-read">
+              TensorRT Python Documentation (Sometimes easier to read):
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="../contributors/useful_links.html#pytorch-functional-api">
+              PyTorch Functional API:
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="../contributors/useful_links.html#pytorch-native-ops">
+              PyTorch native_ops:
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="../contributors/useful_links.html#pytorch-ir-documentation">
+              PyTorch IR Documentation:
+             </a>
+            </li>
+           </ul>
+          </li>
+          <li class="md-nav__item">
+           <span class="md-nav__link caption">
+            <span class="caption-text">
+             Python API Documenation
+            </span>
+           </span>
+          </li>
+          <li class="md-nav__item">
+           <a class="md-nav__link" href="../py_api/trtorch.html">
+            trtorch
+           </a>
+           <ul class="md-nav__list">
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="../py_api/trtorch.html#functions">
+              Functions
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="../py_api/trtorch.html#enums">
+              Enums
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="../py_api/trtorch.html#submodules">
+              Submodules
+             </a>
+            </li>
+           </ul>
+          </li>
+          <li class="md-nav__item">
+           <a class="md-nav__link" href="../py_api/logging.html">
+            trtorch.logging
+           </a>
+          </li>
+          <li class="md-nav__item">
            <span class="md-nav__link caption">
             <span class="caption-text">
              C++ API Documenation
@@ -414,22 +522,22 @@
            </span>
           </li>
           <li class="md-nav__item">
-           <a class="md-nav__link" href="../_api/trtorch_cpp.html">
+           <a class="md-nav__link" href="../_cpp_api/trtorch_cpp.html">
             TRTorch C++ API
            </a>
            <ul class="md-nav__list">
             <li class="md-nav__item">
-             <a class="md-nav__link" href="../_api/trtorch_cpp.html#class-hierarchy">
+             <a class="md-nav__link" href="../_cpp_api/trtorch_cpp.html#class-hierarchy">
               Class Hierarchy
              </a>
             </li>
             <li class="md-nav__item">
-             <a class="md-nav__link" href="../_api/trtorch_cpp.html#file-hierarchy">
+             <a class="md-nav__link" href="../_cpp_api/trtorch_cpp.html#file-hierarchy">
               File Hierarchy
              </a>
             </li>
             <li class="md-nav__item">
-             <a class="md-nav__link" href="../_api/trtorch_cpp.html#full-api">
+             <a class="md-nav__link" href="../_cpp_api/trtorch_cpp.html#full-api">
               Full API
              </a>
             </li>
@@ -455,47 +563,57 @@
            <nav class="md-nav">
             <ul class="md-nav__list">
              <li class="md-nav__item">
-              <a class="md-nav__link" href="#binary-distribution">
-               Binary Distribution
-              </a>
-             </li>
-             <li class="md-nav__item">
-              <a class="md-nav__link" href="#compiling-from-source">
-               Compiling From Source
+              <a class="md-nav__link" href="#dependencies">
+               Dependencies
               </a>
               <nav class="md-nav">
                <ul class="md-nav__list">
                 <li class="md-nav__item">
-                 <a class="md-nav__link" href="#installing-dependencies">
-                  Installing Dependencies
+                 <a class="md-nav__link" href="#python-package">
+                  Python Package
                  </a>
                 </li>
                 <li class="md-nav__item">
-                 <a class="md-nav__link" href="#building-using-cudnn-tensorrt-tarball-distributions">
-                  <strong>
-                   Building using cuDNN &amp; TensorRT tarball distributions
-                  </strong>
+                 <a class="md-nav__link" href="#binary-distribution">
+                  Binary Distribution
+                 </a>
+                </li>
+                <li class="md-nav__item">
+                 <a class="md-nav__link" href="#compiling-from-source">
+                  Compiling From Source
+                 </a>
+                </li>
+               </ul>
+              </nav>
+             </li>
+             <li class="md-nav__item">
+              <a class="md-nav__link" href="#dependencies-for-compilation">
+               Dependencies for Compilation
+              </a>
+             </li>
+             <li class="md-nav__item">
+              <a class="md-nav__link" href="#building-using-cudnn-tensorrt-tarball-distributions">
+               <strong>
+                Building using cuDNN &amp; TensorRT tarball distributions
+               </strong>
+              </a>
+             </li>
+             <li class="md-nav__item">
+              <a class="md-nav__link" href="#building-using-locally-installed-cudnn-tensorrt">
+               <strong>
+                Building using locally installed cuDNN &amp; TensorRT
+               </strong>
+              </a>
+              <nav class="md-nav">
+               <ul class="md-nav__list">
+                <li class="md-nav__item">
+                 <a class="md-nav__link" href="#building-the-python-package">
+                  Building the Python package
                  </a>
                  <nav class="md-nav">
                   <ul class="md-nav__list">
                    <li class="md-nav__item">
                     <a class="md-nav__link" href="#debug-build">
-                     Debug build
-                    </a>
-                   </li>
-                  </ul>
-                 </nav>
-                </li>
-                <li class="md-nav__item">
-                 <a class="md-nav__link" href="#building-using-locally-installed-cudnn-tensorrt">
-                  <strong>
-                   Building using locally installed cuDNN &amp; TensorRT
-                  </strong>
-                 </a>
-                 <nav class="md-nav">
-                  <ul class="md-nav__list">
-                   <li class="md-nav__item">
-                    <a class="md-nav__link" href="#build-from-local-debug">
                      Debug build
                     </a>
                    </li>
@@ -530,14 +648,73 @@
          ¶
         </a>
        </h1>
+       <h2 id="dependencies">
+        Dependencies
+        <a class="headerlink" href="#dependencies" title="Permalink to this headline">
+         ¶
+        </a>
+       </h2>
+       <p>
+        You need to have either PyTorch or LibTorch installed based on if you are using Python or C++
+and you must have CUDA, cuDNN and TensorRT installed.
+       </p>
+       <blockquote>
+        <div>
+         <ul class="simple">
+          <li>
+           <p>
+            <a class="reference external" href="https://www.pytorch.org">
+             https://www.pytorch.org
+            </a>
+           </p>
+          </li>
+          <li>
+           <p>
+            <a class="reference external" href="https://developer.nvidia.com/cuda">
+             https://developer.nvidia.com/cuda
+            </a>
+           </p>
+          </li>
+          <li>
+           <p>
+            <a class="reference external" href="https://developer.nvidia.com/cudnn">
+             https://developer.nvidia.com/cudnn
+            </a>
+           </p>
+          </li>
+          <li>
+           <p>
+            <a class="reference external" href="https://developer.nvidia.com/tensorrt">
+             https://developer.nvidia.com/tensorrt
+            </a>
+           </p>
+          </li>
+         </ul>
+        </div>
+       </blockquote>
+       <h3 id="python-package">
+        Python Package
+        <a class="headerlink" href="#python-package" title="Permalink to this headline">
+         ¶
+        </a>
+       </h3>
+       <p>
+        You can install the python package using
+       </p>
+       <div class="highlight-sh notranslate">
+        <div class="highlight">
+         <pre><span></span>pip3 install trtorch
+</pre>
+        </div>
+       </div>
        <span id="bin-dist">
        </span>
-       <h2 id="binary-distribution">
+       <h3 id="binary-distribution">
         Binary Distribution
         <a class="headerlink" href="#binary-distribution" title="Permalink to this headline">
          ¶
         </a>
-       </h2>
+       </h3>
        <p>
         Precompiled tarballs for releases are provided here:
         <a class="reference external" href="https://github.com/NVIDIA/TRTorch/releases">
@@ -546,20 +723,20 @@
        </p>
        <span id="compile-from-source">
        </span>
-       <h2 id="compiling-from-source">
+       <h3 id="compiling-from-source">
         Compiling From Source
         <a class="headerlink" href="#compiling-from-source" title="Permalink to this headline">
          ¶
         </a>
-       </h2>
+       </h3>
        <span id="installing-deps">
        </span>
-       <h3 id="installing-dependencies">
-        Installing Dependencies
-        <a class="headerlink" href="#installing-dependencies" title="Permalink to this headline">
+       <h2 id="dependencies-for-compilation">
+        Dependencies for Compilation
+        <a class="headerlink" href="#dependencies-for-compilation" title="Permalink to this headline">
          ¶
         </a>
-       </h3>
+       </h2>
        <p>
         TRTorch is built with Bazel, so begin by installing it.
         <a class="reference external" href="https://docs.bazel.build/versions/master/install.html">
@@ -578,14 +755,14 @@ the CUDA driver installed and the container must have CUDA)
        </p>
        <span id="build-from-archive">
        </span>
-       <h3 id="building-using-cudnn-tensorrt-tarball-distributions">
+       <h2 id="building-using-cudnn-tensorrt-tarball-distributions">
         <strong>
          Building using cuDNN &amp; TensorRT tarball distributions
         </strong>
         <a class="headerlink" href="#building-using-cudnn-tensorrt-tarball-distributions" title="Permalink to this headline">
          ¶
         </a>
-       </h3>
+       </h2>
        <blockquote>
         <div>
          <p>
@@ -668,17 +845,15 @@ the CUDA driver installed and the container must have CUDA)
          </span>
         </code>
        </p>
-       <span id="build-from-archive-debug">
-       </span>
-       <h4 id="debug-build">
-        Debug build
-        <a class="headerlink" href="#debug-build" title="Permalink to this headline">
-         ¶
-        </a>
-       </h4>
        <div class="highlight-shell notranslate">
         <div class="highlight">
          <pre><span></span>bazel build //:libtrtorch -c dbg --distdir thrid_party/distdir/<span class="o">[</span>x86_64-linux-gnu <span class="p">|</span> aarch64-linux-gnu<span class="o">]</span>
+</pre>
+        </div>
+       </div>
+       <div class="highlight-shell notranslate">
+        <div class="highlight">
+         <pre><span></span>bazel build //:libtrtorch --config pre_cxx11_abi -c <span class="o">[</span>dbg/opt<span class="o">]</span> --distdir thrid_party/distdir/<span class="o">[</span>x86_64-linux-gnu <span class="p">|</span> aarch64-linux-gnu<span class="o">]</span>
 </pre>
         </div>
        </div>
@@ -692,14 +867,14 @@ the CUDA driver installed and the container must have CUDA)
        </p>
        <span id="build-from-local">
        </span>
-       <h3 id="building-using-locally-installed-cudnn-tensorrt">
+       <h2 id="building-using-locally-installed-cudnn-tensorrt">
         <strong>
          Building using locally installed cuDNN &amp; TensorRT
         </strong>
         <a class="headerlink" href="#building-using-locally-installed-cudnn-tensorrt" title="Permalink to this headline">
          ¶
         </a>
-       </h3>
+       </h2>
        <blockquote>
         <div>
          <p>
@@ -773,14 +948,6 @@ the CUDA driver installed and the container must have CUDA)
          </span>
         </code>
        </p>
-       <span id="id2">
-       </span>
-       <h4 id="build-from-local-debug">
-        Debug build
-        <a class="headerlink" href="#build-from-local-debug" title="Permalink to this headline">
-         ¶
-        </a>
-       </h4>
        <div class="highlight-shell notranslate">
         <div class="highlight">
          <pre><span></span>bazel build //:libtrtorch -c dbg
@@ -792,6 +959,67 @@ the CUDA driver installed and the container must have CUDA)
         <code class="docutils literal notranslate">
          <span class="pre">
           bazel-bin
+         </span>
+        </code>
+       </p>
+       <div class="highlight-shell notranslate">
+        <div class="highlight">
+         <pre><span></span>bazel build //:libtrtorch --config pre_cxx11_abi -c <span class="o">[</span>dbg/opt<span class="o">]</span>
+</pre>
+        </div>
+       </div>
+       <h3 id="building-the-python-package">
+        Building the Python package
+        <a class="headerlink" href="#building-the-python-package" title="Permalink to this headline">
+         ¶
+        </a>
+       </h3>
+       <p>
+        Begin by installing
+        <code class="docutils literal notranslate">
+         <span class="pre">
+          ninja
+         </span>
+        </code>
+       </p>
+       <p>
+        You can build the Python package using
+        <code class="docutils literal notranslate">
+         <span class="pre">
+          setup.py
+         </span>
+        </code>
+        (this will also build the correct version of
+        <code class="docutils literal notranslate">
+         <span class="pre">
+          libtrtorch.so
+         </span>
+        </code>
+        )
+       </p>
+       <div class="highlight-shell notranslate">
+        <div class="highlight">
+         <pre><span></span>python3 setup.py <span class="o">[</span>install/bdist_wheel<span class="o">]</span>
+</pre>
+        </div>
+       </div>
+       <h4 id="debug-build">
+        Debug build
+        <a class="headerlink" href="#debug-build" title="Permalink to this headline">
+         ¶
+        </a>
+       </h4>
+       <div class="highlight-shell notranslate">
+        <div class="highlight">
+         <pre><span></span>python3 setup.py develop <span class="o">[</span>--user<span class="o">]</span>
+</pre>
+        </div>
+       </div>
+       <p>
+        This also compiles a debug build of
+        <code class="docutils literal notranslate">
+         <span class="pre">
+          libtrtorch.so
          </span>
         </code>
        </p>

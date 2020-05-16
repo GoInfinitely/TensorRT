@@ -35,7 +35,7 @@
   <script src="_static/javascripts/modernizr.js">
   </script>
   <title>
-   TRTorch — TRTorch 0.0.1 documentation
+   TRTorch — TRTorch 0.0.2 documentation
   </title>
   <link href="_static/material.css" rel="stylesheet" type="text/css"/>
   <link href="_static/pygments.css" rel="stylesheet" type="text/css"/>
@@ -78,7 +78,7 @@
    <nav class="md-header-nav md-grid">
     <div class="md-flex navheader">
      <div class="md-flex__cell md-flex__cell--shrink">
-      <a class="md-header-nav__button md-logo" href="#" title="TRTorch 0.0.1 documentation">
+      <a class="md-header-nav__button md-logo" href="#" title="TRTorch 0.0.2 documentation">
        <i class="md-icon">
         
        </i>
@@ -150,6 +150,9 @@
        <a href="https://nvidia.github.io/TRTorch/" title="master">
         master
        </a>
+       <a href="https://nvidia.github.io/TRTorch/v0.0.2/" title="v0.0.2">
+        v0.0.2
+       </a>
        <a href="https://nvidia.github.io/TRTorch/v0.0.1/" title="v0.0.1">
         v0.0.1
        </a>
@@ -164,7 +167,7 @@
      <ul class="md-tabs__list">
       <li class="md-tabs__item">
        <a class="md-tabs__link" href="#">
-        TRTorch 0.0.1 documentation
+        TRTorch 0.0.2 documentation
        </a>
       </li>
      </ul>
@@ -177,12 +180,12 @@
        <div class="md-sidebar__inner">
         <nav class="md-nav md-nav--primary" data-md-level="0">
          <label class="md-nav__title md-nav__title--site" for="__drawer">
-          <a class="md-nav__button md-logo" href="#" title="TRTorch 0.0.1 documentation">
+          <a class="md-nav__button md-logo" href="#" title="TRTorch 0.0.2 documentation">
            <i class="md-icon">
             
            </i>
           </a>
-          <a href="#" title="TRTorch 0.0.1 documentation">
+          <a href="#" title="TRTorch 0.0.2 documentation">
            TRTorch
           </a>
          </label>
@@ -213,13 +216,27 @@
            </a>
            <ul class="md-nav__list">
             <li class="md-nav__item">
-             <a class="md-nav__link" href="tutorials/installation.html#binary-distribution">
-              Binary Distribution
+             <a class="md-nav__link" href="tutorials/installation.html#dependencies">
+              Dependencies
              </a>
             </li>
             <li class="md-nav__item">
-             <a class="md-nav__link" href="tutorials/installation.html#compiling-from-source">
-              Compiling From Source
+             <a class="md-nav__link" href="tutorials/installation.html#dependencies-for-compilation">
+              Dependencies for Compilation
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="tutorials/installation.html#building-using-cudnn-tensorrt-tarball-distributions">
+              <strong>
+               Building using cuDNN &amp; TensorRT tarball distributions
+              </strong>
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="tutorials/installation.html#building-using-locally-installed-cudnn-tensorrt">
+              <strong>
+               Building using locally installed cuDNN &amp; TensorRT
+              </strong>
              </a>
             </li>
            </ul>
@@ -235,13 +252,23 @@
              </a>
             </li>
             <li class="md-nav__item">
+             <a class="md-nav__link" href="tutorials/getting_started.html#working-with-torchscript-in-python">
+              Working with TorchScript in Python
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="tutorials/getting_started.html#compiling-with-trtorch-in-python">
+              Compiling with TRTorch in Python
+             </a>
+            </li>
+            <li class="md-nav__item">
              <a class="md-nav__link" href="tutorials/getting_started.html#working-with-torchscript-in-c">
               Working with TorchScript in C++
              </a>
             </li>
             <li class="md-nav__item">
-             <a class="md-nav__link" href="tutorials/getting_started.html#compiling-with-trtorch">
-              Compiling with TRTorch
+             <a class="md-nav__link" href="tutorials/getting_started.html#compiling-with-trtorch-in-c">
+              Compiling with TRTorch in C++
              </a>
             </li>
             <li class="md-nav__item">
@@ -330,6 +357,77 @@
            </ul>
           </li>
           <li class="md-nav__item">
+           <a class="md-nav__link" href="contributors/useful_links.html">
+            Useful Links for TRTorch Development
+           </a>
+           <ul class="md-nav__list">
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="contributors/useful_links.html#tensorrt-available-layers-and-expected-dimensions">
+              TensorRT Available Layers and Expected Dimensions:
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="contributors/useful_links.html#tensorrt-c-documentation">
+              TensorRT C++ Documentation:
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="contributors/useful_links.html#tensorrt-python-documentation-sometimes-easier-to-read">
+              TensorRT Python Documentation (Sometimes easier to read):
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="contributors/useful_links.html#pytorch-functional-api">
+              PyTorch Functional API:
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="contributors/useful_links.html#pytorch-native-ops">
+              PyTorch native_ops:
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="contributors/useful_links.html#pytorch-ir-documentation">
+              PyTorch IR Documentation:
+             </a>
+            </li>
+           </ul>
+          </li>
+          <li class="md-nav__item">
+           <span class="md-nav__link caption">
+            <span class="caption-text">
+             Python API Documenation
+            </span>
+           </span>
+          </li>
+          <li class="md-nav__item">
+           <a class="md-nav__link" href="py_api/trtorch.html">
+            trtorch
+           </a>
+           <ul class="md-nav__list">
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="py_api/trtorch.html#functions">
+              Functions
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="py_api/trtorch.html#enums">
+              Enums
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="py_api/trtorch.html#submodules">
+              Submodules
+             </a>
+            </li>
+           </ul>
+          </li>
+          <li class="md-nav__item">
+           <a class="md-nav__link" href="py_api/logging.html">
+            trtorch.logging
+           </a>
+          </li>
+          <li class="md-nav__item">
            <span class="md-nav__link caption">
             <span class="caption-text">
              C++ API Documenation
@@ -337,22 +435,22 @@
            </span>
           </li>
           <li class="md-nav__item">
-           <a class="md-nav__link" href="_api/trtorch_cpp.html">
+           <a class="md-nav__link" href="_cpp_api/trtorch_cpp.html">
             TRTorch C++ API
            </a>
            <ul class="md-nav__list">
             <li class="md-nav__item">
-             <a class="md-nav__link" href="_api/trtorch_cpp.html#class-hierarchy">
+             <a class="md-nav__link" href="_cpp_api/trtorch_cpp.html#class-hierarchy">
               Class Hierarchy
              </a>
             </li>
             <li class="md-nav__item">
-             <a class="md-nav__link" href="_api/trtorch_cpp.html#file-hierarchy">
+             <a class="md-nav__link" href="_cpp_api/trtorch_cpp.html#file-hierarchy">
               File Hierarchy
              </a>
             </li>
             <li class="md-nav__item">
-             <a class="md-nav__link" href="_api/trtorch_cpp.html#full-api">
+             <a class="md-nav__link" href="_cpp_api/trtorch_cpp.html#full-api">
               Full API
              </a>
             </li>
@@ -390,6 +488,11 @@
              <li class="md-nav__item">
               <a class="md-nav__link" href="#contributor-documentation">
                Contributor Documentation
+              </a>
+             </li>
+             <li class="md-nav__item">
+              <a class="md-nav__link" href="#python-api-documenation">
+               Python API Documenation
               </a>
              </li>
              <li class="md-nav__item">
@@ -518,6 +621,34 @@ operating precision (FP32/FP16/INT8) and other settings for your module.
           </a>
          </p>
         </li>
+        <li>
+         <p>
+          <a class="reference internal" href="contributors/useful_links.html#useful-links">
+           <span class="std std-ref">
+            Useful Links for TRTorch Development
+           </span>
+          </a>
+         </p>
+        </li>
+       </ul>
+       <div class="toctree-wrapper compound">
+       </div>
+       <h2 id="python-api-documenation">
+        Python API Documenation
+        <a class="headerlink" href="#python-api-documenation" title="Permalink to this headline">
+         ¶
+        </a>
+       </h2>
+       <ul class="simple">
+        <li>
+         <p>
+          <a class="reference internal" href="py_api/trtorch.html#trtorch-py">
+           <span class="std std-ref">
+            trtorch
+           </span>
+          </a>
+         </p>
+        </li>
        </ul>
        <div class="toctree-wrapper compound">
        </div>
@@ -530,7 +661,7 @@ operating precision (FP32/FP16/INT8) and other settings for your module.
        <ul class="simple">
         <li>
          <p>
-          <a class="reference internal" href="_api/namespace_trtorch.html#namespace-trtorch">
+          <a class="reference internal" href="_cpp_api/namespace_trtorch.html#namespace-trtorch">
            <span class="std std-ref">
             Namespace trtorch
            </span>
