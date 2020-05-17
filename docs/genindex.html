@@ -35,7 +35,7 @@
   <script src="_static/javascripts/modernizr.js">
   </script>
   <title>
-   Index — TRTorch 0.0.1 documentation
+   Index — TRTorch 0.0.2 documentation
   </title>
   <link href="_static/material.css" rel="stylesheet" type="text/css"/>
   <link href="_static/pygments.css" rel="stylesheet" type="text/css"/>
@@ -77,7 +77,7 @@
    <nav class="md-header-nav md-grid">
     <div class="md-flex navheader">
      <div class="md-flex__cell md-flex__cell--shrink">
-      <a class="md-header-nav__button md-logo" href="index.html" title="TRTorch 0.0.1 documentation">
+      <a class="md-header-nav__button md-logo" href="index.html" title="TRTorch 0.0.2 documentation">
        <i class="md-icon">
         
        </i>
@@ -149,6 +149,9 @@
        <a href="https://nvidia.github.io/TRTorch/" title="master">
         master
        </a>
+       <a href="https://nvidia.github.io/TRTorch/v0.0.2/" title="v0.0.2">
+        v0.0.2
+       </a>
        <a href="https://nvidia.github.io/TRTorch/v0.0.1/" title="v0.0.1">
         v0.0.1
        </a>
@@ -163,7 +166,7 @@
      <ul class="md-tabs__list">
       <li class="md-tabs__item">
        <a class="md-tabs__link" href="index.html">
-        TRTorch 0.0.1 documentation
+        TRTorch 0.0.2 documentation
        </a>
       </li>
      </ul>
@@ -176,12 +179,12 @@
        <div class="md-sidebar__inner">
         <nav class="md-nav md-nav--primary" data-md-level="0">
          <label class="md-nav__title md-nav__title--site" for="__drawer">
-          <a class="md-nav__button md-logo" href="index.html" title="TRTorch 0.0.1 documentation">
+          <a class="md-nav__button md-logo" href="index.html" title="TRTorch 0.0.2 documentation">
            <i class="md-icon">
             
            </i>
           </a>
-          <a href="index.html" title="TRTorch 0.0.1 documentation">
+          <a href="index.html" title="TRTorch 0.0.2 documentation">
            TRTorch
           </a>
          </label>
@@ -212,13 +215,27 @@
            </a>
            <ul class="md-nav__list">
             <li class="md-nav__item">
-             <a class="md-nav__link" href="tutorials/installation.html#binary-distribution">
-              Binary Distribution
+             <a class="md-nav__link" href="tutorials/installation.html#dependencies">
+              Dependencies
              </a>
             </li>
             <li class="md-nav__item">
-             <a class="md-nav__link" href="tutorials/installation.html#compiling-from-source">
-              Compiling From Source
+             <a class="md-nav__link" href="tutorials/installation.html#dependencies-for-compilation">
+              Dependencies for Compilation
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="tutorials/installation.html#building-using-cudnn-tensorrt-tarball-distributions">
+              <strong>
+               Building using cuDNN &amp; TensorRT tarball distributions
+              </strong>
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="tutorials/installation.html#building-using-locally-installed-cudnn-tensorrt">
+              <strong>
+               Building using locally installed cuDNN &amp; TensorRT
+              </strong>
              </a>
             </li>
            </ul>
@@ -234,13 +251,23 @@
              </a>
             </li>
             <li class="md-nav__item">
+             <a class="md-nav__link" href="tutorials/getting_started.html#working-with-torchscript-in-python">
+              Working with TorchScript in Python
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="tutorials/getting_started.html#compiling-with-trtorch-in-python">
+              Compiling with TRTorch in Python
+             </a>
+            </li>
+            <li class="md-nav__item">
              <a class="md-nav__link" href="tutorials/getting_started.html#working-with-torchscript-in-c">
               Working with TorchScript in C++
              </a>
             </li>
             <li class="md-nav__item">
-             <a class="md-nav__link" href="tutorials/getting_started.html#compiling-with-trtorch">
-              Compiling with TRTorch
+             <a class="md-nav__link" href="tutorials/getting_started.html#compiling-with-trtorch-in-c">
+              Compiling with TRTorch in C++
              </a>
             </li>
             <li class="md-nav__item">
@@ -329,6 +356,77 @@
            </ul>
           </li>
           <li class="md-nav__item">
+           <a class="md-nav__link" href="contributors/useful_links.html">
+            Useful Links for TRTorch Development
+           </a>
+           <ul class="md-nav__list">
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="contributors/useful_links.html#tensorrt-available-layers-and-expected-dimensions">
+              TensorRT Available Layers and Expected Dimensions:
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="contributors/useful_links.html#tensorrt-c-documentation">
+              TensorRT C++ Documentation:
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="contributors/useful_links.html#tensorrt-python-documentation-sometimes-easier-to-read">
+              TensorRT Python Documentation (Sometimes easier to read):
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="contributors/useful_links.html#pytorch-functional-api">
+              PyTorch Functional API:
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="contributors/useful_links.html#pytorch-native-ops">
+              PyTorch native_ops:
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="contributors/useful_links.html#pytorch-ir-documentation">
+              PyTorch IR Documentation:
+             </a>
+            </li>
+           </ul>
+          </li>
+          <li class="md-nav__item">
+           <span class="md-nav__link caption">
+            <span class="caption-text">
+             Python API Documenation
+            </span>
+           </span>
+          </li>
+          <li class="md-nav__item">
+           <a class="md-nav__link" href="py_api/trtorch.html">
+            trtorch
+           </a>
+           <ul class="md-nav__list">
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="py_api/trtorch.html#functions">
+              Functions
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="py_api/trtorch.html#enums">
+              Enums
+             </a>
+            </li>
+            <li class="md-nav__item">
+             <a class="md-nav__link" href="py_api/trtorch.html#submodules">
+              Submodules
+             </a>
+            </li>
+           </ul>
+          </li>
+          <li class="md-nav__item">
+           <a class="md-nav__link" href="py_api/logging.html">
+            trtorch.logging
+           </a>
+          </li>
+          <li class="md-nav__item">
            <span class="md-nav__link caption">
             <span class="caption-text">
              C++ API Documenation
@@ -336,22 +434,22 @@
            </span>
           </li>
           <li class="md-nav__item">
-           <a class="md-nav__link" href="_api/trtorch_cpp.html">
+           <a class="md-nav__link" href="_cpp_api/trtorch_cpp.html">
             TRTorch C++ API
            </a>
            <ul class="md-nav__list">
             <li class="md-nav__item">
-             <a class="md-nav__link" href="_api/trtorch_cpp.html#class-hierarchy">
+             <a class="md-nav__link" href="_cpp_api/trtorch_cpp.html#class-hierarchy">
               Class Hierarchy
              </a>
             </li>
             <li class="md-nav__item">
-             <a class="md-nav__link" href="_api/trtorch_cpp.html#file-hierarchy">
+             <a class="md-nav__link" href="_cpp_api/trtorch_cpp.html#file-hierarchy">
               File Hierarchy
              </a>
             </li>
             <li class="md-nav__item">
-             <a class="md-nav__link" href="_api/trtorch_cpp.html#full-api">
+             <a class="md-nav__link" href="_cpp_api/trtorch_cpp.html#full-api">
               Full API
              </a>
             </li>
@@ -380,9 +478,45 @@
         Index
        </h1>
        <div class="genindex-jumpbox">
+        <a href="#C">
+         <strong>
+          C
+         </strong>
+        </a>
+        |
+        <a href="#D">
+         <strong>
+          D
+         </strong>
+        </a>
+        |
+        <a href="#E">
+         <strong>
+          E
+         </strong>
+        </a>
+        |
+        <a href="#G">
+         <strong>
+          G
+         </strong>
+        </a>
+        |
+        <a href="#I">
+         <strong>
+          I
+         </strong>
+        </a>
+        |
         <a href="#L">
          <strong>
           L
+         </strong>
+        </a>
+        |
+        <a href="#M">
+         <strong>
+          M
          </strong>
         </a>
         |
@@ -404,12 +538,168 @@
          </strong>
         </a>
         |
+        <a href="#W">
+         <strong>
+          W
+         </strong>
+        </a>
+        |
         <a href="#X">
          <strong>
           X
          </strong>
         </a>
        </div>
+       <h2 id="C">
+        C
+       </h2>
+       <table class="indextable genindextable" style="width: 100%">
+        <tr>
+         <td style="width: 33%; vertical-align: top;">
+          <ul>
+           <li>
+            <a href="py_api/trtorch.html#trtorch.check_method_op_support">
+             check_method_op_support() (in module trtorch)
+            </a>
+           </li>
+          </ul>
+         </td>
+         <td style="width: 33%; vertical-align: top;">
+          <ul>
+           <li>
+            <a href="py_api/trtorch.html#trtorch.compile">
+             compile() (in module trtorch)
+            </a>
+           </li>
+           <li>
+            <a href="py_api/trtorch.html#trtorch.convert_method_to_trt_engine">
+             convert_method_to_trt_engine() (in module trtorch)
+            </a>
+           </li>
+          </ul>
+         </td>
+        </tr>
+       </table>
+       <h2 id="D">
+        D
+       </h2>
+       <table class="indextable genindextable" style="width: 100%">
+        <tr>
+         <td style="width: 33%; vertical-align: top;">
+          <ul>
+           <li>
+            <a href="py_api/logging.html#trtorch.logging.Level.Debug">
+             Debug (trtorch.logging.Level attribute)
+            </a>
+           </li>
+           <li>
+            <a href="py_api/trtorch.html#trtorch.DeviceType">
+             DeviceType (class in trtorch)
+            </a>
+           </li>
+          </ul>
+         </td>
+         <td style="width: 33%; vertical-align: top;">
+          <ul>
+           <li>
+            <a href="py_api/trtorch.html#trtorch.dtype">
+             dtype (class in trtorch)
+            </a>
+           </li>
+           <li>
+            <a href="py_api/trtorch.html#trtorch.dump_build_info">
+             dump_build_info() (in module trtorch)
+            </a>
+           </li>
+          </ul>
+         </td>
+        </tr>
+       </table>
+       <h2 id="E">
+        E
+       </h2>
+       <table class="indextable genindextable" style="width: 100%">
+        <tr>
+         <td style="width: 33%; vertical-align: top;">
+          <ul>
+           <li>
+            <a href="py_api/trtorch.html#trtorch.EngineCapability">
+             EngineCapability (class in trtorch)
+            </a>
+           </li>
+          </ul>
+         </td>
+         <td style="width: 33%; vertical-align: top;">
+          <ul>
+           <li>
+            <a href="py_api/logging.html#trtorch.logging.Level.Error">
+             Error (trtorch.logging.Level attribute)
+            </a>
+           </li>
+          </ul>
+         </td>
+        </tr>
+       </table>
+       <h2 id="G">
+        G
+       </h2>
+       <table class="indextable genindextable" style="width: 100%">
+        <tr>
+         <td style="width: 33%; vertical-align: top;">
+          <ul>
+           <li>
+            <a href="py_api/trtorch.html#trtorch.get_build_info">
+             get_build_info() (in module trtorch)
+            </a>
+           </li>
+           <li>
+            <a href="py_api/logging.html#trtorch.logging.get_is_colored_output_on">
+             get_is_colored_output_on() (in module trtorch.logging)
+            </a>
+           </li>
+          </ul>
+         </td>
+         <td style="width: 33%; vertical-align: top;">
+          <ul>
+           <li>
+            <a href="py_api/logging.html#trtorch.logging.get_logging_prefix">
+             get_logging_prefix() (in module trtorch.logging)
+            </a>
+           </li>
+           <li>
+            <a href="py_api/logging.html#trtorch.logging.get_reportable_log_level">
+             get_reportable_log_level() (in module trtorch.logging)
+            </a>
+           </li>
+          </ul>
+         </td>
+        </tr>
+       </table>
+       <h2 id="I">
+        I
+       </h2>
+       <table class="indextable genindextable" style="width: 100%">
+        <tr>
+         <td style="width: 33%; vertical-align: top;">
+          <ul>
+           <li>
+            <a href="py_api/logging.html#trtorch.logging.Level.Info">
+             Info (trtorch.logging.Level attribute)
+            </a>
+           </li>
+          </ul>
+         </td>
+         <td style="width: 33%; vertical-align: top;">
+          <ul>
+           <li>
+            <a href="py_api/logging.html#trtorch.logging.Level.InternalError">
+             InternalError (trtorch.logging.Level attribute)
+            </a>
+           </li>
+          </ul>
+         </td>
+        </tr>
+       </table>
        <h2 id="L">
         L
        </h2>
@@ -418,38 +708,43 @@
          <td style="width: 33%; vertical-align: top;">
           <ul>
            <li>
-            <a href="_api/function_logging_8h_1a9b420280bfacc016d7e36a5704021949.html#_CPPv4N7logging7trtorch24get_is_colored_output_onEv">
+            <a href="py_api/logging.html#trtorch.logging.Level">
+             Level (class in trtorch.logging)
+            </a>
+           </li>
+           <li>
+            <a href="py_api/logging.html#trtorch.logging.log">
+             log() (in module trtorch.logging)
+            </a>
+           </li>
+           <li>
+            <a href="_cpp_api/function_logging_8h_1a9b420280bfacc016d7e36a5704021949.html#_CPPv4N7logging7trtorch24get_is_colored_output_onEv">
              logging::trtorch::get_is_colored_output_on (C++ function)
             </a>
            </li>
            <li>
-            <a href="_api/function_logging_8h_1aef44b69c62af7cf2edc8875a9506641a.html#_CPPv4N7logging7trtorch18get_logging_prefixEv">
+            <a href="_cpp_api/function_logging_8h_1aef44b69c62af7cf2edc8875a9506641a.html#_CPPv4N7logging7trtorch18get_logging_prefixEv">
              logging::trtorch::get_logging_prefix (C++ function)
             </a>
            </li>
            <li>
-            <a href="_api/function_logging_8h_1a118d65b179defff7fff279eb9cd126cb.html#_CPPv4N7logging7trtorch24get_reportable_log_levelEv">
+            <a href="_cpp_api/function_logging_8h_1a118d65b179defff7fff279eb9cd126cb.html#_CPPv4N7logging7trtorch24get_reportable_log_levelEv">
              logging::trtorch::get_reportable_log_level (C++ function)
             </a>
            </li>
            <li>
-            <a href="_api/enum_logging_8h_1a5f612ff2f783ff4fbe89d168f0d817d4.html#_CPPv4N7logging7trtorch5LevelE">
+            <a href="_cpp_api/enum_logging_8h_1a5f612ff2f783ff4fbe89d168f0d817d4.html#_CPPv4N7logging7trtorch5LevelE">
              logging::trtorch::Level (C++ enum)
             </a>
            </li>
            <li>
-            <a href="_api/enum_logging_8h_1a5f612ff2f783ff4fbe89d168f0d817d4.html#_CPPv4N7logging7trtorch5Level6kDEBUGE">
+            <a href="_cpp_api/enum_logging_8h_1a5f612ff2f783ff4fbe89d168f0d817d4.html#_CPPv4N7logging7trtorch5Level6kDEBUGE">
              logging::trtorch::Level::kDEBUG (C++ enumerator)
             </a>
            </li>
            <li>
-            <a href="_api/enum_logging_8h_1a5f612ff2f783ff4fbe89d168f0d817d4.html#_CPPv4N7logging7trtorch5Level6kERRORE">
+            <a href="_cpp_api/enum_logging_8h_1a5f612ff2f783ff4fbe89d168f0d817d4.html#_CPPv4N7logging7trtorch5Level6kERRORE">
              logging::trtorch::Level::kERROR (C++ enumerator)
-            </a>
-           </li>
-           <li>
-            <a href="_api/enum_logging_8h_1a5f612ff2f783ff4fbe89d168f0d817d4.html#_CPPv4N7logging7trtorch5Level6kGRAPHE">
-             logging::trtorch::Level::kGRAPH (C++ enumerator)
             </a>
            </li>
           </ul>
@@ -457,39 +752,70 @@
          <td style="width: 33%; vertical-align: top;">
           <ul>
            <li>
-            <a href="_api/enum_logging_8h_1a5f612ff2f783ff4fbe89d168f0d817d4.html#_CPPv4N7logging7trtorch5Level5kINFOE">
+            <a href="_cpp_api/enum_logging_8h_1a5f612ff2f783ff4fbe89d168f0d817d4.html#_CPPv4N7logging7trtorch5Level6kGRAPHE">
+             logging::trtorch::Level::kGRAPH (C++ enumerator)
+            </a>
+           </li>
+           <li>
+            <a href="_cpp_api/enum_logging_8h_1a5f612ff2f783ff4fbe89d168f0d817d4.html#_CPPv4N7logging7trtorch5Level5kINFOE">
              logging::trtorch::Level::kINFO (C++ enumerator)
             </a>
            </li>
            <li>
-            <a href="_api/enum_logging_8h_1a5f612ff2f783ff4fbe89d168f0d817d4.html#_CPPv4N7logging7trtorch5Level15kINTERNAL_ERRORE">
+            <a href="_cpp_api/enum_logging_8h_1a5f612ff2f783ff4fbe89d168f0d817d4.html#_CPPv4N7logging7trtorch5Level15kINTERNAL_ERRORE">
              logging::trtorch::Level::kINTERNAL_ERROR (C++ enumerator)
             </a>
            </li>
            <li>
-            <a href="_api/enum_logging_8h_1a5f612ff2f783ff4fbe89d168f0d817d4.html#_CPPv4N7logging7trtorch5Level8kWARNINGE">
+            <a href="_cpp_api/enum_logging_8h_1a5f612ff2f783ff4fbe89d168f0d817d4.html#_CPPv4N7logging7trtorch5Level8kWARNINGE">
              logging::trtorch::Level::kWARNING (C++ enumerator)
             </a>
            </li>
            <li>
-            <a href="_api/function_logging_8h_1abc57d473f3af292551dee8b9c78373ad.html#_CPPv4N7logging7trtorch3logE5LevelNSt6stringE">
+            <a href="_cpp_api/function_logging_8h_1abc57d473f3af292551dee8b9c78373ad.html#_CPPv4N7logging7trtorch3logE5LevelNSt6stringE">
              logging::trtorch::log (C++ function)
             </a>
            </li>
            <li>
-            <a href="_api/function_logging_8h_1aa533955a2b908db9e5df5acdfa24715f.html#_CPPv4N7logging7trtorch24set_is_colored_output_onEb">
+            <a href="_cpp_api/function_logging_8h_1aa533955a2b908db9e5df5acdfa24715f.html#_CPPv4N7logging7trtorch24set_is_colored_output_onEb">
              logging::trtorch::set_is_colored_output_on (C++ function)
             </a>
            </li>
            <li>
-            <a href="_api/function_logging_8h_1a396a688110397538f8b3fb7dfdaf38bb.html#_CPPv4N7logging7trtorch18set_logging_prefixENSt6stringE">
+            <a href="_cpp_api/function_logging_8h_1a396a688110397538f8b3fb7dfdaf38bb.html#_CPPv4N7logging7trtorch18set_logging_prefixENSt6stringE">
              logging::trtorch::set_logging_prefix (C++ function)
             </a>
            </li>
            <li>
-            <a href="_api/function_logging_8h_1adf5435f0dbb09c0d931a1b851847236b.html#_CPPv4N7logging7trtorch24set_reportable_log_levelE5Level">
+            <a href="_cpp_api/function_logging_8h_1adf5435f0dbb09c0d931a1b851847236b.html#_CPPv4N7logging7trtorch24set_reportable_log_levelE5Level">
              logging::trtorch::set_reportable_log_level (C++ function)
             </a>
+           </li>
+          </ul>
+         </td>
+        </tr>
+       </table>
+       <h2 id="M">
+        M
+       </h2>
+       <table class="indextable genindextable" style="width: 100%">
+        <tr>
+         <td style="width: 33%; vertical-align: top;">
+          <ul>
+           <li>
+            module
+            <ul>
+             <li>
+              <a href="py_api/trtorch.html#module-trtorch">
+               trtorch
+              </a>
+             </li>
+             <li>
+              <a href="py_api/logging.html#module-trtorch.logging">
+               trtorch.logging
+              </a>
+             </li>
+            </ul>
            </li>
           </ul>
          </td>
@@ -503,7 +829,7 @@
          <td style="width: 33%; vertical-align: top;">
           <ul>
            <li>
-            <a href="_api/function_trtorch_8h_1a5f33b142bc2f3f2aaf462270b3ad7e31.html#_CPPv4I0EN3ptq7trtorch26make_int8_cache_calibratorE19Int8CacheCalibratorI9AlgorithmERKNSt6stringE">
+            <a href="_cpp_api/function_trtorch_8h_1a5f33b142bc2f3f2aaf462270b3ad7e31.html#_CPPv4I0EN3ptq7trtorch26make_int8_cache_calibratorE19Int8CacheCalibratorI9AlgorithmERKNSt6stringE">
              ptq::trtorch::make_int8_cache_calibrator (C++ function)
             </a>
            </li>
@@ -512,7 +838,7 @@
          <td style="width: 33%; vertical-align: top;">
           <ul>
            <li>
-            <a href="_api/function_trtorch_8h_1a4422781719d7befedb364cacd91c6247.html#_CPPv4I00EN3ptq7trtorch20make_int8_calibratorE14Int8CalibratorI9Algorithm10DataLoaderE10DataLoaderRKNSt6stringEb">
+            <a href="_cpp_api/function_trtorch_8h_1a4422781719d7befedb364cacd91c6247.html#_CPPv4I00EN3ptq7trtorch20make_int8_calibratorE14Int8CalibratorI9Algorithm10DataLoaderE10DataLoaderRKNSt6stringEb">
              ptq::trtorch::make_int8_calibrator (C++ function)
             </a>
            </li>
@@ -528,7 +854,26 @@
          <td style="width: 33%; vertical-align: top;">
           <ul>
            <li>
-            <a href="_api/define_macros_8h_1a18d295a837ac71add5578860b55e5502.html#c.STR">
+            <a href="py_api/logging.html#trtorch.logging.set_is_colored_output_on">
+             set_is_colored_output_on() (in module trtorch.logging)
+            </a>
+           </li>
+           <li>
+            <a href="py_api/logging.html#trtorch.logging.set_logging_prefix">
+             set_logging_prefix() (in module trtorch.logging)
+            </a>
+           </li>
+          </ul>
+         </td>
+         <td style="width: 33%; vertical-align: top;">
+          <ul>
+           <li>
+            <a href="py_api/logging.html#trtorch.logging.set_reportable_log_level">
+             set_reportable_log_level() (in module trtorch.logging)
+            </a>
+           </li>
+           <li>
+            <a href="_cpp_api/define_macros_8h_1a18d295a837ac71add5578860b55e5502.html#c.STR">
              STR (C macro)
             </a>
            </li>
@@ -544,289 +889,291 @@
          <td style="width: 33%; vertical-align: top;">
           <ul>
            <li>
-            <a href="_api/function_trtorch_8h_1ab01696cfe08b6a5293c55935a9713c25.html#_CPPv4N7trtorch26CheckMethodOperatorSupportERKN5torch3jit6ModuleENSt6stringE">
+            trtorch
+            <ul>
+             <li>
+              <a href="py_api/trtorch.html#module-trtorch">
+               module
+              </a>
+             </li>
+            </ul>
+           </li>
+           <li>
+            trtorch.logging
+            <ul>
+             <li>
+              <a href="py_api/logging.html#module-trtorch.logging">
+               module
+              </a>
+             </li>
+            </ul>
+           </li>
+           <li>
+            <a href="_cpp_api/function_trtorch_8h_1ab01696cfe08b6a5293c55935a9713c25.html#_CPPv4N7trtorch26CheckMethodOperatorSupportERKN5torch3jit6ModuleENSt6stringE">
              trtorch::CheckMethodOperatorSupport (C++ function)
             </a>
            </li>
            <li>
-            <a href="_api/function_trtorch_8h_1ae38897d1ca4438227c970029d0f76fb5.html#_CPPv4N7trtorch12CompileGraphERKN5torch3jit6ModuleE9ExtraInfo">
+            <a href="_cpp_api/function_trtorch_8h_1ae38897d1ca4438227c970029d0f76fb5.html#_CPPv4N7trtorch12CompileGraphERKN5torch3jit6ModuleE9ExtraInfo">
              trtorch::CompileGraph (C++ function)
             </a>
            </li>
            <li>
-            <a href="_api/function_trtorch_8h_1a536bba54b70e44554099d23fa3d7e804.html#_CPPv4N7trtorch23ConvertGraphToTRTEngineERKN5torch3jit6ModuleENSt6stringE9ExtraInfo">
+            <a href="_cpp_api/function_trtorch_8h_1a536bba54b70e44554099d23fa3d7e804.html#_CPPv4N7trtorch23ConvertGraphToTRTEngineERKN5torch3jit6ModuleENSt6stringE9ExtraInfo">
              trtorch::ConvertGraphToTRTEngine (C++ function)
             </a>
            </li>
            <li>
-            <a href="_api/function_trtorch_8h_1a726f6e7091b6b7be45b5a4275b2ffb10.html#_CPPv4N7trtorch15dump_build_infoEv">
+            <a href="_cpp_api/function_trtorch_8h_1a726f6e7091b6b7be45b5a4275b2ffb10.html#_CPPv4N7trtorch15dump_build_infoEv">
              trtorch::dump_build_info (C++ function)
             </a>
            </li>
            <li>
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfoE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfoE">
              trtorch::ExtraInfo (C++ struct)
             </a>
            </li>
            <li>
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo18allow_gpu_fallbackE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo18allow_gpu_fallbackE">
              trtorch::ExtraInfo::allow_gpu_fallback (C++ member)
             </a>
            </li>
            <li>
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10capabilityE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10capabilityE">
              trtorch::ExtraInfo::capability (C++ member)
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ExtraInfo_1_1DataType.html#_CPPv4N7trtorch9ExtraInfo8DataTypeE">
+            <a href="_cpp_api/classtrtorch_1_1ExtraInfo_1_1DataType.html#_CPPv4N7trtorch9ExtraInfo8DataTypeE">
              trtorch::ExtraInfo::DataType (C++ class)
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo8DataTypeE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo8DataTypeE">
              [1]
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ExtraInfo_1_1DataType.html#_CPPv4N7trtorch9ExtraInfo8DataType8DataTypeE5Value">
+            <a href="_cpp_api/classtrtorch_1_1ExtraInfo_1_1DataType.html#_CPPv4N7trtorch9ExtraInfo8DataType8DataTypeE5Value">
              trtorch::ExtraInfo::DataType::DataType (C++ function)
             </a>
             ,
-            <a href="_api/classtrtorch_1_1ExtraInfo_1_1DataType.html#_CPPv4N7trtorch9ExtraInfo8DataType8DataTypeEN3c1010ScalarTypeE">
+            <a href="_cpp_api/classtrtorch_1_1ExtraInfo_1_1DataType.html#_CPPv4N7trtorch9ExtraInfo8DataType8DataTypeEN3c1010ScalarTypeE">
              [1]
             </a>
             ,
-            <a href="_api/classtrtorch_1_1ExtraInfo_1_1DataType.html#_CPPv4N7trtorch9ExtraInfo8DataType8DataTypeEv">
+            <a href="_cpp_api/classtrtorch_1_1ExtraInfo_1_1DataType.html#_CPPv4N7trtorch9ExtraInfo8DataType8DataTypeEv">
              [2]
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo8DataType8DataTypeE5Value">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo8DataType8DataTypeE5Value">
              [3]
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo8DataType8DataTypeEN3c1010ScalarTypeE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo8DataType8DataTypeEN3c1010ScalarTypeE">
              [4]
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo8DataType8DataTypeEv">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo8DataType8DataTypeEv">
              [5]
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ExtraInfo_1_1DataType.html#_CPPv4N7trtorch9ExtraInfo8DataTypecvbEv">
+            <a href="_cpp_api/classtrtorch_1_1ExtraInfo_1_1DataType.html#_CPPv4N7trtorch9ExtraInfo8DataTypecvbEv">
              trtorch::ExtraInfo::DataType::operator bool (C++ function)
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo8DataTypecvbEv">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo8DataTypecvbEv">
              [1]
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ExtraInfo_1_1DataType.html#_CPPv4NK7trtorch9ExtraInfo8DataTypecv5ValueEv">
+            <a href="_cpp_api/classtrtorch_1_1ExtraInfo_1_1DataType.html#_CPPv4NK7trtorch9ExtraInfo8DataTypecv5ValueEv">
              trtorch::ExtraInfo::DataType::operator Value (C++ function)
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4NK7trtorch9ExtraInfo8DataTypecv5ValueEv">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4NK7trtorch9ExtraInfo8DataTypecv5ValueEv">
              [1]
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ExtraInfo_1_1DataType.html#_CPPv4NK7trtorch9ExtraInfo8DataTypeneE8DataType">
+            <a href="_cpp_api/classtrtorch_1_1ExtraInfo_1_1DataType.html#_CPPv4NK7trtorch9ExtraInfo8DataTypeneE8DataType">
              trtorch::ExtraInfo::DataType::operator!= (C++ function)
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4NK7trtorch9ExtraInfo8DataTypeneE8DataType">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4NK7trtorch9ExtraInfo8DataTypeneE8DataType">
              [1]
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ExtraInfo_1_1DataType.html#_CPPv4NK7trtorch9ExtraInfo8DataTypeeqE8DataType">
+            <a href="_cpp_api/classtrtorch_1_1ExtraInfo_1_1DataType.html#_CPPv4NK7trtorch9ExtraInfo8DataTypeeqE8DataType">
              trtorch::ExtraInfo::DataType::operator== (C++ function)
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4NK7trtorch9ExtraInfo8DataTypeeqE8DataType">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4NK7trtorch9ExtraInfo8DataTypeeqE8DataType">
              [1]
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ExtraInfo_1_1DataType.html#_CPPv4N7trtorch9ExtraInfo8DataType5ValueE">
+            <a href="_cpp_api/classtrtorch_1_1ExtraInfo_1_1DataType.html#_CPPv4N7trtorch9ExtraInfo8DataType5ValueE">
              trtorch::ExtraInfo::DataType::Value (C++ enum)
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo8DataType5ValueE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo8DataType5ValueE">
              [1]
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ExtraInfo_1_1DataType.html#_CPPv4N7trtorch9ExtraInfo8DataType5Value5kCharE">
+            <a href="_cpp_api/classtrtorch_1_1ExtraInfo_1_1DataType.html#_CPPv4N7trtorch9ExtraInfo8DataType5Value5kCharE">
              trtorch::ExtraInfo::DataType::Value::kChar (C++ enumerator)
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo8DataType5Value5kCharE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo8DataType5Value5kCharE">
              [1]
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ExtraInfo_1_1DataType.html#_CPPv4N7trtorch9ExtraInfo8DataType5Value6kFloatE">
+            <a href="_cpp_api/classtrtorch_1_1ExtraInfo_1_1DataType.html#_CPPv4N7trtorch9ExtraInfo8DataType5Value6kFloatE">
              trtorch::ExtraInfo::DataType::Value::kFloat (C++ enumerator)
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo8DataType5Value6kFloatE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo8DataType5Value6kFloatE">
              [1]
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ExtraInfo_1_1DataType.html#_CPPv4N7trtorch9ExtraInfo8DataType5Value5kHalfE">
+            <a href="_cpp_api/classtrtorch_1_1ExtraInfo_1_1DataType.html#_CPPv4N7trtorch9ExtraInfo8DataType5Value5kHalfE">
              trtorch::ExtraInfo::DataType::Value::kHalf (C++ enumerator)
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo8DataType5Value5kHalfE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo8DataType5Value5kHalfE">
              [1]
             </a>
            </li>
            <li>
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo5debugE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo5debugE">
              trtorch::ExtraInfo::debug (C++ member)
             </a>
            </li>
            <li>
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo6deviceE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo6deviceE">
              trtorch::ExtraInfo::device (C++ member)
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ExtraInfo_1_1DeviceType.html#_CPPv4N7trtorch9ExtraInfo10DeviceTypeE">
+            <a href="_cpp_api/classtrtorch_1_1ExtraInfo_1_1DeviceType.html#_CPPv4N7trtorch9ExtraInfo10DeviceTypeE">
              trtorch::ExtraInfo::DeviceType (C++ class)
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10DeviceTypeE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10DeviceTypeE">
              [1]
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ExtraInfo_1_1DeviceType.html#_CPPv4N7trtorch9ExtraInfo10DeviceType10DeviceTypeE5Value">
+            <a href="_cpp_api/classtrtorch_1_1ExtraInfo_1_1DeviceType.html#_CPPv4N7trtorch9ExtraInfo10DeviceType10DeviceTypeE5Value">
              trtorch::ExtraInfo::DeviceType::DeviceType (C++ function)
             </a>
             ,
-            <a href="_api/classtrtorch_1_1ExtraInfo_1_1DeviceType.html#_CPPv4N7trtorch9ExtraInfo10DeviceType10DeviceTypeEN3c1010DeviceTypeE">
+            <a href="_cpp_api/classtrtorch_1_1ExtraInfo_1_1DeviceType.html#_CPPv4N7trtorch9ExtraInfo10DeviceType10DeviceTypeEN3c1010DeviceTypeE">
              [1]
             </a>
             ,
-            <a href="_api/classtrtorch_1_1ExtraInfo_1_1DeviceType.html#_CPPv4N7trtorch9ExtraInfo10DeviceType10DeviceTypeEv">
+            <a href="_cpp_api/classtrtorch_1_1ExtraInfo_1_1DeviceType.html#_CPPv4N7trtorch9ExtraInfo10DeviceType10DeviceTypeEv">
              [2]
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10DeviceType10DeviceTypeE5Value">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10DeviceType10DeviceTypeE5Value">
              [3]
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10DeviceType10DeviceTypeEN3c1010DeviceTypeE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10DeviceType10DeviceTypeEN3c1010DeviceTypeE">
              [4]
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10DeviceType10DeviceTypeEv">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10DeviceType10DeviceTypeEv">
              [5]
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ExtraInfo_1_1DeviceType.html#_CPPv4N7trtorch9ExtraInfo10DeviceTypecvbEv">
+            <a href="_cpp_api/classtrtorch_1_1ExtraInfo_1_1DeviceType.html#_CPPv4N7trtorch9ExtraInfo10DeviceTypecvbEv">
              trtorch::ExtraInfo::DeviceType::operator bool (C++ function)
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10DeviceTypecvbEv">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10DeviceTypecvbEv">
              [1]
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ExtraInfo_1_1DeviceType.html#_CPPv4NK7trtorch9ExtraInfo10DeviceTypecv5ValueEv">
+            <a href="_cpp_api/classtrtorch_1_1ExtraInfo_1_1DeviceType.html#_CPPv4NK7trtorch9ExtraInfo10DeviceTypecv5ValueEv">
              trtorch::ExtraInfo::DeviceType::operator Value (C++ function)
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4NK7trtorch9ExtraInfo10DeviceTypecv5ValueEv">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4NK7trtorch9ExtraInfo10DeviceTypecv5ValueEv">
              [1]
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ExtraInfo_1_1DeviceType.html#_CPPv4NK7trtorch9ExtraInfo10DeviceTypeneE10DeviceType">
+            <a href="_cpp_api/classtrtorch_1_1ExtraInfo_1_1DeviceType.html#_CPPv4NK7trtorch9ExtraInfo10DeviceTypeneE10DeviceType">
              trtorch::ExtraInfo::DeviceType::operator!= (C++ function)
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4NK7trtorch9ExtraInfo10DeviceTypeneE10DeviceType">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4NK7trtorch9ExtraInfo10DeviceTypeneE10DeviceType">
              [1]
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ExtraInfo_1_1DeviceType.html#_CPPv4NK7trtorch9ExtraInfo10DeviceTypeeqE10DeviceType">
+            <a href="_cpp_api/classtrtorch_1_1ExtraInfo_1_1DeviceType.html#_CPPv4NK7trtorch9ExtraInfo10DeviceTypeeqE10DeviceType">
              trtorch::ExtraInfo::DeviceType::operator== (C++ function)
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4NK7trtorch9ExtraInfo10DeviceTypeeqE10DeviceType">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4NK7trtorch9ExtraInfo10DeviceTypeeqE10DeviceType">
              [1]
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ExtraInfo_1_1DeviceType.html#_CPPv4N7trtorch9ExtraInfo10DeviceType5ValueE">
+            <a href="_cpp_api/classtrtorch_1_1ExtraInfo_1_1DeviceType.html#_CPPv4N7trtorch9ExtraInfo10DeviceType5ValueE">
              trtorch::ExtraInfo::DeviceType::Value (C++ enum)
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10DeviceType5ValueE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10DeviceType5ValueE">
              [1]
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ExtraInfo_1_1DeviceType.html#_CPPv4N7trtorch9ExtraInfo10DeviceType5Value4kDLAE">
+            <a href="_cpp_api/classtrtorch_1_1ExtraInfo_1_1DeviceType.html#_CPPv4N7trtorch9ExtraInfo10DeviceType5Value4kDLAE">
              trtorch::ExtraInfo::DeviceType::Value::kDLA (C++ enumerator)
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10DeviceType5Value4kDLAE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10DeviceType5Value4kDLAE">
              [1]
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ExtraInfo_1_1DeviceType.html#_CPPv4N7trtorch9ExtraInfo10DeviceType5Value4kGPUE">
+            <a href="_cpp_api/classtrtorch_1_1ExtraInfo_1_1DeviceType.html#_CPPv4N7trtorch9ExtraInfo10DeviceType5Value4kGPUE">
              trtorch::ExtraInfo::DeviceType::Value::kGPU (C++ enumerator)
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10DeviceType5Value4kGPUE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10DeviceType5Value4kGPUE">
              [1]
             </a>
            </li>
            <li>
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo16EngineCapabilityE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo16EngineCapabilityE">
              trtorch::ExtraInfo::EngineCapability (C++ enum)
             </a>
            </li>
            <li>
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo16EngineCapability8kDEFAULTE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo16EngineCapability8kDEFAULTE">
              trtorch::ExtraInfo::EngineCapability::kDEFAULT (C++ enumerator)
             </a>
            </li>
            <li>
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo16EngineCapability9kSAFE_DLAE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo16EngineCapability9kSAFE_DLAE">
              trtorch::ExtraInfo::EngineCapability::kSAFE_DLA (C++ enumerator)
             </a>
            </li>
            <li>
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo16EngineCapability9kSAFE_GPUE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo16EngineCapability9kSAFE_GPUE">
              trtorch::ExtraInfo::EngineCapability::kSAFE_GPU (C++ enumerator)
-            </a>
-           </li>
-           <li>
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo9ExtraInfoENSt6vectorI10InputRangeEE">
-             trtorch::ExtraInfo::ExtraInfo (C++ function)
-            </a>
-            ,
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo9ExtraInfoENSt6vectorIN3c108ArrayRefI7int64_tEEEE">
-             [1]
-            </a>
-            ,
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo9ExtraInfoENSt6vectorINSt6vectorI7int64_tEEEE">
-             [2]
-            </a>
-           </li>
-           <li>
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo12input_rangesE">
-             trtorch::ExtraInfo::input_ranges (C++ member)
             </a>
            </li>
           </ul>
@@ -834,217 +1181,251 @@
          <td style="width: 33%; vertical-align: top;">
           <ul>
            <li>
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10InputRangeE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo9ExtraInfoENSt6vectorI10InputRangeEE">
+             trtorch::ExtraInfo::ExtraInfo (C++ function)
+            </a>
+            ,
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo9ExtraInfoENSt6vectorIN3c108ArrayRefI7int64_tEEEE">
+             [1]
+            </a>
+            ,
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo9ExtraInfoENSt6vectorINSt6vectorI7int64_tEEEE">
+             [2]
+            </a>
+           </li>
+           <li>
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo12input_rangesE">
+             trtorch::ExtraInfo::input_ranges (C++ member)
+            </a>
+           </li>
+           <li>
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10InputRangeE">
              trtorch::ExtraInfo::InputRange (C++ struct)
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo_1_1InputRange.html#_CPPv4N7trtorch9ExtraInfo10InputRangeE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo_1_1InputRange.html#_CPPv4N7trtorch9ExtraInfo10InputRangeE">
              [1]
             </a>
            </li>
            <li>
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10InputRange10InputRangeEN3c108ArrayRefI7int64_tEE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10InputRange10InputRangeEN3c108ArrayRefI7int64_tEE">
              trtorch::ExtraInfo::InputRange::InputRange (C++ function)
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10InputRange10InputRangeEN3c108ArrayRefI7int64_tEEN3c108ArrayRefI7int64_tEEN3c108ArrayRefI7int64_tEE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10InputRange10InputRangeEN3c108ArrayRefI7int64_tEEN3c108ArrayRefI7int64_tEEN3c108ArrayRefI7int64_tEE">
              [1]
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10InputRange10InputRangeENSt6vectorI7int64_tEE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10InputRange10InputRangeENSt6vectorI7int64_tEE">
              [2]
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10InputRange10InputRangeENSt6vectorI7int64_tEENSt6vectorI7int64_tEENSt6vectorI7int64_tEE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10InputRange10InputRangeENSt6vectorI7int64_tEENSt6vectorI7int64_tEENSt6vectorI7int64_tEE">
              [3]
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo_1_1InputRange.html#_CPPv4N7trtorch9ExtraInfo10InputRange10InputRangeEN3c108ArrayRefI7int64_tEE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo_1_1InputRange.html#_CPPv4N7trtorch9ExtraInfo10InputRange10InputRangeEN3c108ArrayRefI7int64_tEE">
              [4]
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo_1_1InputRange.html#_CPPv4N7trtorch9ExtraInfo10InputRange10InputRangeEN3c108ArrayRefI7int64_tEEN3c108ArrayRefI7int64_tEEN3c108ArrayRefI7int64_tEE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo_1_1InputRange.html#_CPPv4N7trtorch9ExtraInfo10InputRange10InputRangeEN3c108ArrayRefI7int64_tEEN3c108ArrayRefI7int64_tEEN3c108ArrayRefI7int64_tEE">
              [5]
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo_1_1InputRange.html#_CPPv4N7trtorch9ExtraInfo10InputRange10InputRangeENSt6vectorI7int64_tEE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo_1_1InputRange.html#_CPPv4N7trtorch9ExtraInfo10InputRange10InputRangeENSt6vectorI7int64_tEE">
              [6]
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo_1_1InputRange.html#_CPPv4N7trtorch9ExtraInfo10InputRange10InputRangeENSt6vectorI7int64_tEENSt6vectorI7int64_tEENSt6vectorI7int64_tEE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo_1_1InputRange.html#_CPPv4N7trtorch9ExtraInfo10InputRange10InputRangeENSt6vectorI7int64_tEENSt6vectorI7int64_tEENSt6vectorI7int64_tEE">
              [7]
             </a>
            </li>
            <li>
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10InputRange3maxE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10InputRange3maxE">
              trtorch::ExtraInfo::InputRange::max (C++ member)
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo_1_1InputRange.html#_CPPv4N7trtorch9ExtraInfo10InputRange3maxE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo_1_1InputRange.html#_CPPv4N7trtorch9ExtraInfo10InputRange3maxE">
              [1]
             </a>
            </li>
            <li>
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10InputRange3minE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10InputRange3minE">
              trtorch::ExtraInfo::InputRange::min (C++ member)
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo_1_1InputRange.html#_CPPv4N7trtorch9ExtraInfo10InputRange3minE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo_1_1InputRange.html#_CPPv4N7trtorch9ExtraInfo10InputRange3minE">
              [1]
             </a>
            </li>
            <li>
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10InputRange3optE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo10InputRange3optE">
              trtorch::ExtraInfo::InputRange::opt (C++ member)
             </a>
             ,
-            <a href="_api/structtrtorch_1_1ExtraInfo_1_1InputRange.html#_CPPv4N7trtorch9ExtraInfo10InputRange3optE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo_1_1InputRange.html#_CPPv4N7trtorch9ExtraInfo10InputRange3optE">
              [1]
             </a>
            </li>
            <li>
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo14max_batch_sizeE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo14max_batch_sizeE">
              trtorch::ExtraInfo::max_batch_size (C++ member)
             </a>
            </li>
            <li>
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo20num_avg_timing_itersE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo20num_avg_timing_itersE">
              trtorch::ExtraInfo::num_avg_timing_iters (C++ member)
             </a>
            </li>
            <li>
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo20num_min_timing_itersE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo20num_min_timing_itersE">
              trtorch::ExtraInfo::num_min_timing_iters (C++ member)
             </a>
            </li>
            <li>
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo12op_precisionE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo12op_precisionE">
              trtorch::ExtraInfo::op_precision (C++ member)
             </a>
            </li>
            <li>
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo14ptq_calibratorE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo14ptq_calibratorE">
              trtorch::ExtraInfo::ptq_calibrator (C++ member)
             </a>
            </li>
            <li>
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo5refitE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo5refitE">
              trtorch::ExtraInfo::refit (C++ member)
             </a>
            </li>
            <li>
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo12strict_typesE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo12strict_typesE">
              trtorch::ExtraInfo::strict_types (C++ member)
             </a>
            </li>
            <li>
-            <a href="_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo14workspace_sizeE">
+            <a href="_cpp_api/structtrtorch_1_1ExtraInfo.html#_CPPv4N7trtorch9ExtraInfo14workspace_sizeE">
              trtorch::ExtraInfo::workspace_size (C++ member)
             </a>
            </li>
            <li>
-            <a href="_api/function_trtorch_8h_1a2cf17d43ba9117b3b4d652744b4f0447.html#_CPPv4N7trtorch14get_build_infoEv">
+            <a href="_cpp_api/function_trtorch_8h_1a2cf17d43ba9117b3b4d652744b4f0447.html#_CPPv4N7trtorch14get_build_infoEv">
              trtorch::get_build_info (C++ function)
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ptq_1_1Int8CacheCalibrator.html#_CPPv4I0EN7trtorch3ptq19Int8CacheCalibratorE">
+            <a href="_cpp_api/classtrtorch_1_1ptq_1_1Int8CacheCalibrator.html#_CPPv4I0EN7trtorch3ptq19Int8CacheCalibratorE">
              trtorch::ptq::Int8CacheCalibrator (C++ class)
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ptq_1_1Int8CacheCalibrator.html#_CPPv4N7trtorch3ptq19Int8CacheCalibrator8getBatchEA_PvA_PKci">
+            <a href="_cpp_api/classtrtorch_1_1ptq_1_1Int8CacheCalibrator.html#_CPPv4N7trtorch3ptq19Int8CacheCalibrator8getBatchEA_PvA_PKci">
              trtorch::ptq::Int8CacheCalibrator::getBatch (C++ function)
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ptq_1_1Int8CacheCalibrator.html#_CPPv4NK7trtorch3ptq19Int8CacheCalibrator12getBatchSizeEv">
+            <a href="_cpp_api/classtrtorch_1_1ptq_1_1Int8CacheCalibrator.html#_CPPv4NK7trtorch3ptq19Int8CacheCalibrator12getBatchSizeEv">
              trtorch::ptq::Int8CacheCalibrator::getBatchSize (C++ function)
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ptq_1_1Int8CacheCalibrator.html#_CPPv4N7trtorch3ptq19Int8CacheCalibrator19Int8CacheCalibratorERKNSt6stringE">
+            <a href="_cpp_api/classtrtorch_1_1ptq_1_1Int8CacheCalibrator.html#_CPPv4N7trtorch3ptq19Int8CacheCalibrator19Int8CacheCalibratorERKNSt6stringE">
              trtorch::ptq::Int8CacheCalibrator::Int8CacheCalibrator (C++ function)
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ptq_1_1Int8CacheCalibrator.html#_CPPv4N7trtorch3ptq19Int8CacheCalibratorcvPN8nvinfer115IInt8CalibratorEEv">
+            <a href="_cpp_api/classtrtorch_1_1ptq_1_1Int8CacheCalibrator.html#_CPPv4N7trtorch3ptq19Int8CacheCalibratorcvPN8nvinfer115IInt8CalibratorEEv">
              trtorch::ptq::Int8CacheCalibrator::operator nvinfer1::IInt8Calibrator* (C++ function)
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ptq_1_1Int8CacheCalibrator.html#_CPPv4N7trtorch3ptq19Int8CacheCalibrator20readCalibrationCacheER6size_t">
+            <a href="_cpp_api/classtrtorch_1_1ptq_1_1Int8CacheCalibrator.html#_CPPv4N7trtorch3ptq19Int8CacheCalibrator20readCalibrationCacheER6size_t">
              trtorch::ptq::Int8CacheCalibrator::readCalibrationCache (C++ function)
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ptq_1_1Int8CacheCalibrator.html#_CPPv4N7trtorch3ptq19Int8CacheCalibrator21writeCalibrationCacheEPKv6size_t">
+            <a href="_cpp_api/classtrtorch_1_1ptq_1_1Int8CacheCalibrator.html#_CPPv4N7trtorch3ptq19Int8CacheCalibrator21writeCalibrationCacheEPKv6size_t">
              trtorch::ptq::Int8CacheCalibrator::writeCalibrationCache (C++ function)
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ptq_1_1Int8Calibrator.html#_CPPv4I00EN7trtorch3ptq14Int8CalibratorE">
+            <a href="_cpp_api/classtrtorch_1_1ptq_1_1Int8Calibrator.html#_CPPv4I00EN7trtorch3ptq14Int8CalibratorE">
              trtorch::ptq::Int8Calibrator (C++ class)
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ptq_1_1Int8Calibrator.html#_CPPv4N7trtorch3ptq14Int8Calibrator8getBatchEA_PvA_PKci">
+            <a href="_cpp_api/classtrtorch_1_1ptq_1_1Int8Calibrator.html#_CPPv4N7trtorch3ptq14Int8Calibrator8getBatchEA_PvA_PKci">
              trtorch::ptq::Int8Calibrator::getBatch (C++ function)
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ptq_1_1Int8Calibrator.html#_CPPv4NK7trtorch3ptq14Int8Calibrator12getBatchSizeEv">
+            <a href="_cpp_api/classtrtorch_1_1ptq_1_1Int8Calibrator.html#_CPPv4NK7trtorch3ptq14Int8Calibrator12getBatchSizeEv">
              trtorch::ptq::Int8Calibrator::getBatchSize (C++ function)
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ptq_1_1Int8Calibrator.html#_CPPv4N7trtorch3ptq14Int8Calibrator14Int8CalibratorE19DataLoaderUniquePtrRKNSt6stringEb">
+            <a href="_cpp_api/classtrtorch_1_1ptq_1_1Int8Calibrator.html#_CPPv4N7trtorch3ptq14Int8Calibrator14Int8CalibratorE19DataLoaderUniquePtrRKNSt6stringEb">
              trtorch::ptq::Int8Calibrator::Int8Calibrator (C++ function)
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ptq_1_1Int8Calibrator.html#_CPPv4N7trtorch3ptq14Int8CalibratorcvPN8nvinfer115IInt8CalibratorEEv">
+            <a href="_cpp_api/classtrtorch_1_1ptq_1_1Int8Calibrator.html#_CPPv4N7trtorch3ptq14Int8CalibratorcvPN8nvinfer115IInt8CalibratorEEv">
              trtorch::ptq::Int8Calibrator::operator nvinfer1::IInt8Calibrator* (C++ function)
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ptq_1_1Int8Calibrator.html#_CPPv4N7trtorch3ptq14Int8Calibrator20readCalibrationCacheER6size_t">
+            <a href="_cpp_api/classtrtorch_1_1ptq_1_1Int8Calibrator.html#_CPPv4N7trtorch3ptq14Int8Calibrator20readCalibrationCacheER6size_t">
              trtorch::ptq::Int8Calibrator::readCalibrationCache (C++ function)
             </a>
            </li>
            <li>
-            <a href="_api/classtrtorch_1_1ptq_1_1Int8Calibrator.html#_CPPv4N7trtorch3ptq14Int8Calibrator21writeCalibrationCacheEPKv6size_t">
+            <a href="_cpp_api/classtrtorch_1_1ptq_1_1Int8Calibrator.html#_CPPv4N7trtorch3ptq14Int8Calibrator21writeCalibrationCacheEPKv6size_t">
              trtorch::ptq::Int8Calibrator::writeCalibrationCache (C++ function)
             </a>
            </li>
            <li>
-            <a href="_api/define_macros_8h_1a20c1fbeb21757871c52299dc52351b5f.html#c.TRTORCH_API">
+            <a href="_cpp_api/define_macros_8h_1a20c1fbeb21757871c52299dc52351b5f.html#c.TRTORCH_API">
              TRTORCH_API (C macro)
             </a>
            </li>
            <li>
-            <a href="_api/define_macros_8h_1a25ee153c325dfc7466a33cbd5c1ff055.html#c.TRTORCH_HIDDEN">
+            <a href="_cpp_api/define_macros_8h_1a25ee153c325dfc7466a33cbd5c1ff055.html#c.TRTORCH_HIDDEN">
              TRTORCH_HIDDEN (C macro)
             </a>
            </li>
            <li>
-            <a href="_api/define_macros_8h_1a48d6029a45583a06848891cb0e86f7ba.html#c.TRTORCH_MAJOR_VERSION">
+            <a href="_cpp_api/define_macros_8h_1a48d6029a45583a06848891cb0e86f7ba.html#c.TRTORCH_MAJOR_VERSION">
              TRTORCH_MAJOR_VERSION (C macro)
             </a>
            </li>
            <li>
-            <a href="_api/define_macros_8h_1ae1c56ab8a40af292a9a4964651524d84.html#c.TRTORCH_MINOR_VERSION">
+            <a href="_cpp_api/define_macros_8h_1ae1c56ab8a40af292a9a4964651524d84.html#c.TRTORCH_MINOR_VERSION">
              TRTORCH_MINOR_VERSION (C macro)
             </a>
            </li>
            <li>
-            <a href="_api/define_macros_8h_1a71b02dddfabe869498ad5a88e11c440f.html#c.TRTORCH_PATCH_VERSION">
+            <a href="_cpp_api/define_macros_8h_1a71b02dddfabe869498ad5a88e11c440f.html#c.TRTORCH_PATCH_VERSION">
              TRTORCH_PATCH_VERSION (C macro)
             </a>
            </li>
            <li>
-            <a href="_api/define_macros_8h_1a9d31d0569348d109b1b069b972dd143e.html#c.TRTORCH_VERSION">
+            <a href="_cpp_api/define_macros_8h_1a9d31d0569348d109b1b069b972dd143e.html#c.TRTORCH_VERSION">
              TRTORCH_VERSION (C macro)
+            </a>
+           </li>
+          </ul>
+         </td>
+        </tr>
+       </table>
+       <h2 id="W">
+        W
+       </h2>
+       <table class="indextable genindextable" style="width: 100%">
+        <tr>
+         <td style="width: 33%; vertical-align: top;">
+          <ul>
+           <li>
+            <a href="py_api/logging.html#trtorch.logging.Level.Warning">
+             Warning (trtorch.logging.Level attribute)
             </a>
            </li>
           </ul>
@@ -1059,7 +1440,7 @@
          <td style="width: 33%; vertical-align: top;">
           <ul>
            <li>
-            <a href="_api/define_macros_8h_1abe87b341f562fd1cf40b7672e4d759da.html#c.XSTR">
+            <a href="_cpp_api/define_macros_8h_1abe87b341f562fd1cf40b7672e4d759da.html#c.XSTR">
              XSTR (C macro)
             </a>
            </li>
