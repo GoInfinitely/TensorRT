@@ -1,10 +1,13 @@
 ---
 name: "\U0001F41B Bug Report"
 about: Submit a bug report on an issue encountered with TRTorch
+title: "\U0001F41B [Bug] Encountered bug when using TRTorch"
+labels: bug
+assignees: ''
 
 ---
 
-## 🐛 Bug
+##  Bug Description
 
 <!-- A clear and concise description of what the bug is. -->
 
