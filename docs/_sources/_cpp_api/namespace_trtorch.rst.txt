@@ -32,6 +32,8 @@ Classes
 
 - :ref:`exhale_struct_structtrtorch_1_1CompileSpec_1_1InputRange`
 
+- :ref:`exhale_struct_structtrtorch_1_1CompileSpec_1_1TorchFallback`
+
 - :ref:`exhale_class_classtrtorch_1_1CompileSpec_1_1DataType`
 
 - :ref:`exhale_class_classtrtorch_1_1CompileSpec_1_1Device_1_1DeviceType`
@@ -48,6 +50,8 @@ Functions
 - :ref:`exhale_function_trtorch_8h_1af19cb866b0520fc84b69a1cf25a52b65`
 
 - :ref:`exhale_function_trtorch_8h_1a726f6e7091b6b7be45b5a4275b2ffb10`
+
+- :ref:`exhale_function_trtorch_8h_1ac4ead1d30e521d581462bb51e283be08`
 
 - :ref:`exhale_function_trtorch_8h_1a2cf17d43ba9117b3b4d652744b4f0447`
 

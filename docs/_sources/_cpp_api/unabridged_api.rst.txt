@@ -43,6 +43,11 @@ Classes and Structs
 .. toctree::
    :maxdepth: 5
 
+   structtrtorch_1_1CompileSpec_1_1TorchFallback.rst
+
+.. toctree::
+   :maxdepth: 5
+
    classtrtorch_1_1CompileSpec_1_1DataType.rst
 
 .. toctree::
@@ -92,6 +97,11 @@ Functions
    :maxdepth: 5
 
    function_trtorch_8h_1a726f6e7091b6b7be45b5a4275b2ffb10.rst
+
+.. toctree::
+   :maxdepth: 5
+
+   function_trtorch_8h_1ac4ead1d30e521d581462bb51e283be08.rst
 
 .. toctree::
    :maxdepth: 5
