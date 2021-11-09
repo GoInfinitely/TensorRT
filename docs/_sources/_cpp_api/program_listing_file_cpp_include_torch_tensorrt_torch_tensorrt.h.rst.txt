@@ -135,7 +135,6 @@ Program Listing for File torch_tensorrt.h
      kDLA_STANDALONE,
    };
    
-   
    class TORCHTRT_API TensorFormat {
     public:
      enum Value : int8_t {
