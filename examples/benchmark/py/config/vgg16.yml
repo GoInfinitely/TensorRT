@@ -1,7 +1,6 @@
 --- 
 backend: 
-  - torch
-  - torch_tensorrt
+  - all
 input: 
   input0: 
     - 1
