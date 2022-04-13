@@ -4,7 +4,7 @@ from dataclasses import replace, field, dataclass
 
 import torch
 import torchvision
-from fx2trt_oss.fx import lower_to_trt
+from fx2trt_oss.fx.lower import lower_to_trt
 from fx2trt_oss.fx.utils import LowerPrecision
 
 
@@ -172,8 +172,7 @@ def run_configuration_benchmark(
             module,
             input,
             max_batch_size=conf.batch_size,
-            fp16_mode=LowerPrecision.FP16
-            if conf.fp16 else LowerPrecision.FP32
+            lower_precision=LowerPrecision.FP16 if conf.fp16 else LowerPrecision.FP32,
         )
         time = benchmark_torch_function(conf.batch_iter, lambda: lowered_module(*input))
     else:
