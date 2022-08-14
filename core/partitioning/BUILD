@@ -24,6 +24,7 @@ cc_library(
         "//core/ir",
         "//core/conversion",
         "//core/lowering",
+        "//core/partitioning/partitioningctx",
         "//core/partitioning/partitioninginfo",
         "//core/partitioning/segmentedblock",
     ] + select({
