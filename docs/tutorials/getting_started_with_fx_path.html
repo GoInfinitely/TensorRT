@@ -9,22 +9,22 @@
   <meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
+
   <title>Torch-TensorRT (FX Frontend) User Guide &mdash; Torch-TensorRT master documentation</title>
-  
 
-  
-  
-  
-  
 
-  
 
-  
-  
-    
 
-  
+
+
+
+
+
+
+
+
+
+
 
   <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
   <!-- <link rel="stylesheet" href="../_static/pygments.css" type="text/css" /> -->
@@ -36,11 +36,11 @@
     <link rel="next" title="Post Training Quantization (PTQ)" href="ptq.html" />
     <link rel="prev" title="Creating a TorchScript Module" href="creating_torchscript_module_in_python.html" />
   <!-- Google Analytics -->
-  
-  <!-- End Google Analytics -->
-  
 
-  
+  <!-- End Google Analytics -->
+
+
+
   <script src="../_static/js/modernizr.min.js"></script>
 
   <!-- Preload the theme fonts -->
@@ -180,9 +180,9 @@
 
 <body class="pytorch-body">
 
-   
 
-    
+
+
 
     <div class="table-of-contents-link-wrapper">
       <span>Table of Contents</span>
@@ -193,21 +193,21 @@
       <div class="pytorch-side-scroll">
         <div class="pytorch-menu pytorch-menu-vertical" data-spy="affix" role="navigation" aria-label="main navigation">
           <div class="pytorch-left-menu-search">
-            
 
-            
-              
-              
+
+
+
+
                 <div class="version">
-                  master (1.2.0a0+450c869)
+                  master (1.2.0)
                 </div>
-              
-            
-
-            
 
 
-  
+
+
+
+
+
 
 
 <div role="search">
@@ -218,15 +218,15 @@
   </form>
 </div>
 
-            
+
           </div>
 
-          
-            
-            
-              
-            
-            
+
+
+
+
+
+
               <p class="caption" role="heading"><span class="caption-text">Getting Started</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="../getting_started/installation.html">Installation</a></li>
@@ -277,8 +277,8 @@
 <li class="toctree-l1"><a class="reference internal" href="../indices/supported_ops.html">Operators Supported</a></li>
 </ul>
 
-            
-          
+
+
         </div>
       </div>
     </nav>
@@ -286,7 +286,7 @@
     <div class="pytorch-container">
       <div class="pytorch-page-level-bar" id="pytorch-page-level-bar">
         <div class="pytorch-breadcrumbs-wrapper">
-          
+
 
 
 
@@ -305,30 +305,30 @@
 <div role="navigation" aria-label="breadcrumbs navigation">
 
   <ul class="pytorch-breadcrumbs">
-    
+
       <li>
         <a href="../index.html">
-          
+
             Docs
-          
+
         </a> &gt;
       </li>
 
-        
+
       <li>Torch-TensorRT (FX Frontend) User Guide</li>
-    
-    
+
+
       <li class="pytorch-breadcrumbs-aside">
-        
-            
+
+
             <a href="../_sources/tutorials/getting_started_with_fx_path.rst.txt" rel="nofollow"><img src="../_static/images/view-page-source-icon.svg"></a>
-          
-        
+
+
       </li>
-    
+
   </ul>
 
-  
+
 </div>
         </div>
 
@@ -340,13 +340,13 @@
       <section data-toggle="wy-nav-shift" id="pytorch-content-wrap" class="pytorch-content-wrap">
         <div class="pytorch-content-left">
 
-        
-          
+
+
           <div class="rst-content">
-          
+
             <div role="main" class="main-content" itemscope="itemscope" itemtype="http://schema.org/Article">
              <article itemprop="articleBody" id="pytorch-article" class="pytorch-article">
-              
+
   <section id="torch-tensorrt-fx-frontend-user-guide">
 <span id="getting-started-with-fx"></span><h1>Torch-TensorRT (FX Frontend) User Guide<a class="headerlink" href="#torch-tensorrt-fx-frontend-user-guide" title="Permalink to this headline">¶</a></h1>
 <p>Torch-TensorRT (FX Frontend) is a tool that can convert a PyTorch model through <code class="docutils literal notranslate"><span class="pre">torch.fx</span></code> to an
@@ -364,39 +364,39 @@ $ python py/torch_tensorrt/fx/example/lower_example.py
 <h2>Converting a PyTorch Model to TensorRT Engine<a class="headerlink" href="#converting-a-pytorch-model-to-tensorrt-engine" title="Permalink to this headline">¶</a></h2>
 <p>In general, users are welcome to use the <code class="docutils literal notranslate"><span class="pre">compile()</span></code> to finish the conversion from a model to tensorRT engine. It is a
 wrapper API that consists of the major steps needed to finish this converison. Please refer to an example usage in <code class="docutils literal notranslate"><span class="pre">lower_example.py</span></code> file under <code class="docutils literal notranslate"><span class="pre">examples/fx</span></code>.</p>
-<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>def compile<span class="o">(</span>
-    module: nn.Module,
-    input,
-    <span class="nv">max_batch_size</span><span class="o">=</span><span class="m">2048</span>,
-    <span class="nv">max_workspace_size</span><span class="o">=</span><span class="m">33554432</span>,
-    <span class="nv">explicit_batch_dimension</span><span class="o">=</span>False,
-    <span class="nv">lower_precision</span><span class="o">=</span>LowerPrecision.FP16,
-    <span class="nv">verbose_log</span><span class="o">=</span>False,
-    <span class="nv">timing_cache_prefix</span><span class="o">=</span><span class="s2">&quot;&quot;</span>,
-    <span class="nv">save_timing_cache</span><span class="o">=</span>False,
-    <span class="nv">cuda_graph_batch_size</span><span class="o">=</span>-1,
-    <span class="nv">dynamic_batch</span><span class="o">=</span>True,
-<span class="o">)</span> -&gt; nn.Module:
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">compile</span><span class="p">(</span>
+    <span class="n">module</span><span class="p">:</span> <span class="n">nn</span><span class="o">.</span><span class="n">Module</span><span class="p">,</span>
+    <span class="nb">input</span><span class="p">,</span>
+    <span class="n">max_batch_size</span><span class="o">=</span><span class="mi">2048</span><span class="p">,</span>
+    <span class="n">max_workspace_size</span><span class="o">=</span><span class="mi">33554432</span><span class="p">,</span>
+    <span class="n">explicit_batch_dimension</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>
+    <span class="n">lower_precision</span><span class="o">=</span><span class="n">LowerPrecision</span><span class="o">.</span><span class="n">FP16</span><span class="p">,</span>
+    <span class="n">verbose_log</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>
+    <span class="n">timing_cache_prefix</span><span class="o">=</span><span class="s2">&quot;&quot;</span><span class="p">,</span>
+    <span class="n">save_timing_cache</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>
+    <span class="n">cuda_graph_batch_size</span><span class="o">=-</span><span class="mi">1</span><span class="p">,</span>
+    <span class="n">dynamic_batch</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">nn</span><span class="o">.</span><span class="n">Module</span><span class="p">:</span>
 
-    <span class="s2">&quot;&quot;&quot;</span>
-<span class="s2">    Takes in original module, input and lowering setting, run lowering workflow to turn module</span>
-<span class="s2">    into lowered module, or so called TRTModule.</span>
+    <span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">    Takes in original module, input and lowering setting, run lowering workflow to turn module</span>
+<span class="sd">    into lowered module, or so called TRTModule.</span>
 
-<span class="s2">    Args:</span>
-<span class="s2">        module: Original module for lowering.</span>
-<span class="s2">        input: Input for module.</span>
-<span class="s2">        max_batch_size: Maximum batch size (must be &gt;= 1 to be set, 0 means not set)</span>
-<span class="s2">        max_workspace_size: Maximum size of workspace given to TensorRT.</span>
-<span class="s2">        explicit_batch_dimension: Use explicit batch dimension in TensorRT if set True, otherwise use implicit batch dimension.</span>
-<span class="s2">        lower_precision: lower_precision config given to TRTModule.</span>
-<span class="s2">        verbose_log: Enable verbose log for TensorRT if set True.</span>
-<span class="s2">        timing_cache_prefix: Timing cache file name for timing cache used by fx2trt.</span>
-<span class="s2">        save_timing_cache: Update timing cache with current timing cache data if set to True.</span>
-<span class="s2">        cuda_graph_batch_size: Cuda graph batch size, default to be -1.</span>
-<span class="s2">        dynamic_batch: batch dimension (dim=0) is dynamic.</span>
-<span class="s2">    Returns:</span>
-<span class="s2">        A torch.nn.Module lowered by TensorRT.</span>
-<span class="s2">    &quot;&quot;&quot;</span>
+<span class="sd">    Args:</span>
+<span class="sd">        module: Original module for lowering.</span>
+<span class="sd">        input: Input for module.</span>
+<span class="sd">        max_batch_size: Maximum batch size (must be &gt;= 1 to be set, 0 means not set)</span>
+<span class="sd">        max_workspace_size: Maximum size of workspace given to TensorRT.</span>
+<span class="sd">        explicit_batch_dimension: Use explicit batch dimension in TensorRT if set True, otherwise use implicit batch dimension.</span>
+<span class="sd">        lower_precision: lower_precision config given to TRTModule.</span>
+<span class="sd">        verbose_log: Enable verbose log for TensorRT if set True.</span>
+<span class="sd">        timing_cache_prefix: Timing cache file name for timing cache used by fx2trt.</span>
+<span class="sd">        save_timing_cache: Update timing cache with current timing cache data if set to True.</span>
+<span class="sd">        cuda_graph_batch_size: Cuda graph batch size, default to be -1.</span>
+<span class="sd">        dynamic_batch: batch dimension (dim=0) is dynamic.</span>
+<span class="sd">    Returns:</span>
+<span class="sd">        A torch.nn.Module lowered by TensorRT.</span>
+<span class="sd">    &quot;&quot;&quot;</span>
 </pre></div>
 </div>
 <p>In this section, we will go through an example to illustrate the major steps that fx path uses.
@@ -405,16 +405,16 @@ Users can refer to <code class="docutils literal notranslate"><span class="pre">
 <li><p><strong>Step 1: Trace the model with acc_tracer</strong></p></li>
 </ul>
 <p>Acc_tracer is a tracer inheritated from FX tracer. It comes with args normalizer to convert all args to kwargs and pass to TRT converters.</p>
-<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>import torch_tensorrt.fx.tracer.acc_tracer.acc_tracer as acc_tracer
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">torch_tensorrt.fx.tracer.acc_tracer.acc_tracer</span> <span class="k">as</span> <span class="nn">acc_tracer</span>
 
 <span class="c1"># Build the model which needs to be a PyTorch nn.Module.</span>
-<span class="nv">my_pytorch_model</span> <span class="o">=</span> build_model<span class="o">()</span>
+<span class="n">my_pytorch_model</span> <span class="o">=</span> <span class="n">build_model</span><span class="p">()</span>
 
 <span class="c1"># Prepare inputs to the model. Inputs have to be a List of Tensors</span>
-<span class="nv">inputs</span> <span class="o">=</span> <span class="o">[</span>Tensor, Tensor, ...<span class="o">]</span>
+<span class="n">inputs</span> <span class="o">=</span> <span class="p">[</span><span class="n">Tensor</span><span class="p">,</span> <span class="n">Tensor</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
 
 <span class="c1"># Trace the model with acc_tracer.</span>
-<span class="nv">acc_mod</span> <span class="o">=</span> acc_tracer.trace<span class="o">(</span>my_pytorch_model, inputs<span class="o">)</span>
+<span class="n">acc_mod</span> <span class="o">=</span> <span class="n">acc_tracer</span><span class="o">.</span><span class="n">trace</span><span class="p">(</span><span class="n">my_pytorch_model</span><span class="p">,</span> <span class="n">inputs</span><span class="p">)</span>
 </pre></div>
 </div>
 <p><em>Common Errors:</em></p>
@@ -429,83 +429,73 @@ This means the model contains dynamic control flow. Please refer to section “D
 2. Inputs, outputs and activations have batch dimension as the major dimension.
 3. All the operators in the model do not modify batch dimension (permute, transpose, split, etc.) or compute over batch dimension (sum, softmax, etc.).</p>
 <p>For examples of the last path, if we have a 3D tensor t shaped as (batch, sequence, dimension), operations such as torch.transpose(0, 2). If any of these three are not satisfied, we’ll need to specify InputTensorSpec as inputs with dynamic range.</p>
-<p>c</p>
-<blockquote>
-<div><p>import deeplearning.trt.fx2trt.converter.converters
-from torch.fx.experimental.fx2trt.fx2trt import InputTensorSpec, TRTInterpreter</p>
-<p># InputTensorSpec is a dataclass we use to store input information.
-# There’re two ways we can build input_specs.
-# Option 1, build it manually.
-input_specs = [</p>
-<blockquote>
-<div><p>InputTensorSpec(shape=(1, 2, 3), dtype=torch.float32),
-InputTensorSpec(shape=(1, 4, 5), dtype=torch.float32),</p>
-</div></blockquote>
-<p>]
-# Option 2, build it using sample_inputs where user provide a sample
-inputs = [
-torch.rand((1,2,3), dtype=torch.float32),
-torch.rand((1,4,5), dtype=torch.float32),
-]
-input_specs = InputTensorSpec.from_tensors(inputs)</p>
-<p># IMPORTANT: If dynamic shape is needed, we need to build it slightly differently.
-input_specs = [</p>
-<blockquote>
-<div><dl>
-<dt>InputTensorSpec(</dt><dd><p>shape=(-1, 2, 3),
-dtype=torch.float32,
-# Currently we only support one set of dynamic range. User may set other dimensions but it is not promised to work for any models
-# (min_shape, optimize_target_shape, max_shape)
-# For more information refer to fx/input_tensor_spec.py
-shape_ranges = [</p>
-<blockquote>
-<div><p>((1, 2, 3), (4, 2, 3), (100, 2, 3)),</p>
-</div></blockquote>
-<p>],</p>
-</dd>
-</dl>
-<p>),
-InputTensorSpec(shape=(1, 4, 5), dtype=torch.float32),</p>
-</div></blockquote>
-<p>]</p>
-<p># Build a TRT interpreter. Set explicit_batch_dimension accordingly.
-interpreter = TRTInterpreter(</p>
-<blockquote>
-<div><p>acc_mod, input_specs, explicit_batch_dimension=True/False</p>
-</div></blockquote>
-<p>)</p>
-<p># The output of TRTInterpreter run() is wrapped as TRTInterpreterResult.
-# The TRTInterpreterResult contains required parameter to build TRTModule,
-# and other informational output from TRTInterpreter run.
-class TRTInterpreterResult(NamedTuple):</p>
-<blockquote>
-<div><p>engine: Any
-input_names: Sequence[str]
-output_names: Sequence[str]
-serialized_cache: bytearray</p>
-</div></blockquote>
-<p>#max_batch_size: set accordingly for maximum batch size you will use.
-#max_workspace_size: set to the maximum size we can afford for temporary buffer
-#lower_precision: the precision model layers are running on (TensorRT will choose the best perforamnce precision).
-#sparse_weights: allow the builder to examine weights and use optimized functions when weights have suitable sparsity
-#force_fp32_output: force output to be fp32
-#strict_type_constraints: Usually we should set it to False unless we want to control the precision of certain layer for numeric #reasons.
-#algorithm_selector: set up algorithm selection for certain layer
-#timing_cache: enable timing cache for TensorRT
-#profiling_verbosity: TensorRT logging level
-trt_interpreter_result = interpreter.run(</p>
-<blockquote>
-<div><p>max_batch_size=64,
-max_workspace_size=1 &lt;&lt; 25,
-sparse_weights=False,
-force_fp32_output=False,
-strict_type_constraints=False,
-algorithm_selector=None,
-timing_cache=None,
-profiling_verbosity=None,</p>
-</div></blockquote>
-<p>)</p>
-</div></blockquote>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">torch_tensorrt.fx.converters</span>
+<span class="kn">from</span> <span class="nn">torch_tensorrt.fx</span> <span class="kn">import</span> <span class="n">InputTensorSpec</span><span class="p">,</span> <span class="n">TRTInterpreter</span>
+
+<span class="c1"># InputTensorSpec is a dataclass we use to store input information.</span>
+<span class="c1"># There&#39;re two ways we can build input_specs.</span>
+<span class="c1"># Option 1, build it manually.</span>
+<span class="n">input_specs</span> <span class="o">=</span> <span class="p">[</span>
+  <span class="n">InputTensorSpec</span><span class="p">(</span><span class="n">shape</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="n">dtype</span><span class="o">=</span><span class="n">torch</span><span class="o">.</span><span class="n">float32</span><span class="p">),</span>
+  <span class="n">InputTensorSpec</span><span class="p">(</span><span class="n">shape</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">),</span> <span class="n">dtype</span><span class="o">=</span><span class="n">torch</span><span class="o">.</span><span class="n">float32</span><span class="p">),</span>
+<span class="p">]</span>
+<span class="c1"># Option 2, build it using sample_inputs where user provide a sample</span>
+<span class="n">inputs</span> <span class="o">=</span> <span class="p">[</span>
+<span class="n">torch</span><span class="o">.</span><span class="n">rand</span><span class="p">((</span><span class="mi">1</span><span class="p">,</span><span class="mi">2</span><span class="p">,</span><span class="mi">3</span><span class="p">),</span> <span class="n">dtype</span><span class="o">=</span><span class="n">torch</span><span class="o">.</span><span class="n">float32</span><span class="p">),</span>
+<span class="n">torch</span><span class="o">.</span><span class="n">rand</span><span class="p">((</span><span class="mi">1</span><span class="p">,</span><span class="mi">4</span><span class="p">,</span><span class="mi">5</span><span class="p">),</span> <span class="n">dtype</span><span class="o">=</span><span class="n">torch</span><span class="o">.</span><span class="n">float32</span><span class="p">),</span>
+<span class="p">]</span>
+<span class="n">input_specs</span> <span class="o">=</span> <span class="n">InputTensorSpec</span><span class="o">.</span><span class="n">from_tensors</span><span class="p">(</span><span class="n">inputs</span><span class="p">)</span>
+
+<span class="c1"># IMPORTANT: If dynamic shape is needed, we need to build it slightly differently.</span>
+<span class="n">input_specs</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="n">InputTensorSpec</span><span class="p">(</span>
+        <span class="n">shape</span><span class="o">=</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span>
+        <span class="n">dtype</span><span class="o">=</span><span class="n">torch</span><span class="o">.</span><span class="n">float32</span><span class="p">,</span>
+        <span class="c1"># Currently we only support one set of dynamic range. User may set other dimensions but it is not promised to work for any models</span>
+        <span class="c1"># (min_shape, optimize_target_shape, max_shape)</span>
+        <span class="c1"># For more information refer to fx/input_tensor_spec.py</span>
+        <span class="n">shape_ranges</span> <span class="o">=</span> <span class="p">[</span>
+            <span class="p">((</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="p">(</span><span class="mi">100</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">)),</span>
+        <span class="p">],</span>
+    <span class="p">),</span>
+    <span class="n">InputTensorSpec</span><span class="p">(</span><span class="n">shape</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">),</span> <span class="n">dtype</span><span class="o">=</span><span class="n">torch</span><span class="o">.</span><span class="n">float32</span><span class="p">),</span>
+<span class="p">]</span>
+
+<span class="c1"># Build a TRT interpreter. Set explicit_batch_dimension accordingly.</span>
+<span class="n">interpreter</span> <span class="o">=</span> <span class="n">TRTInterpreter</span><span class="p">(</span>
+    <span class="n">acc_mod</span><span class="p">,</span> <span class="n">input_specs</span><span class="p">,</span> <span class="n">explicit_batch_dimension</span><span class="o">=</span><span class="kc">True</span><span class="o">/</span><span class="kc">False</span>
+<span class="p">)</span>
+
+<span class="c1"># The output of TRTInterpreter run() is wrapped as TRTInterpreterResult.</span>
+<span class="c1"># The TRTInterpreterResult contains required parameter to build TRTModule,</span>
+<span class="c1"># and other informational output from TRTInterpreter run.</span>
+<span class="k">class</span> <span class="nc">TRTInterpreterResult</span><span class="p">(</span><span class="n">NamedTuple</span><span class="p">):</span>
+    <span class="n">engine</span><span class="p">:</span> <span class="n">Any</span>
+    <span class="n">input_names</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+    <span class="n">output_names</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+    <span class="n">serialized_cache</span><span class="p">:</span> <span class="nb">bytearray</span>
+
+<span class="c1">#max_batch_size: set accordingly for maximum batch size you will use.</span>
+<span class="c1">#max_workspace_size: set to the maximum size we can afford for temporary buffer</span>
+<span class="c1">#lower_precision: the precision model layers are running on (TensorRT will choose the best perforamnce precision).</span>
+<span class="c1">#sparse_weights: allow the builder to examine weights and use optimized functions when weights have suitable sparsity</span>
+<span class="c1">#force_fp32_output: force output to be fp32</span>
+<span class="c1">#strict_type_constraints: Usually we should set it to False unless we want to control the precision of certain layer for numeric #reasons.</span>
+<span class="c1">#algorithm_selector: set up algorithm selection for certain layer</span>
+<span class="c1">#timing_cache: enable timing cache for TensorRT</span>
+<span class="c1">#profiling_verbosity: TensorRT logging level</span>
+<span class="n">trt_interpreter_result</span> <span class="o">=</span> <span class="n">interpreter</span><span class="o">.</span><span class="n">run</span><span class="p">(</span>
+    <span class="n">max_batch_size</span><span class="o">=</span><span class="mi">64</span><span class="p">,</span>
+    <span class="n">max_workspace_size</span><span class="o">=</span><span class="mi">1</span> <span class="o">&lt;&lt;</span> <span class="mi">25</span><span class="p">,</span>
+    <span class="n">sparse_weights</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>
+    <span class="n">force_fp32_output</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>
+    <span class="n">strict_type_constraints</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>
+    <span class="n">algorithm_selector</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span>
+    <span class="n">timing_cache</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span>
+    <span class="n">profiling_verbosity</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span>
+<span class="p">)</span>
+</pre></div>
+</div>
 <p><em>Common Errors:</em></p>
 <p>RuntimeError: Conversion of function xxx not currently supported!
 - This means we don’t have the support for this xxx operator. Please refer to section “How to add a missing op” below for further instructions.</p>
@@ -513,16 +503,16 @@ profiling_verbosity=None,</p>
 <li><p><strong>Step 3: Run the model</strong></p></li>
 </ul>
 <p>One way is using TRTModule, which is basically a PyTorch nn.Module.</p>
-<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>from torch_tensorrt.fx import TRTModule
-<span class="nv">mod</span> <span class="o">=</span> TRTModule<span class="o">(</span>
-    trt_interpreter_result.engine,
-    trt_interpreter_result.input_names,
-    trt_interpreter_result.output_names<span class="o">)</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span> <span class="nn">torch_tensorrt.fx</span> <span class="kn">import</span> <span class="n">TRTModule</span>
+<span class="n">mod</span> <span class="o">=</span> <span class="n">TRTModule</span><span class="p">(</span>
+    <span class="n">trt_interpreter_result</span><span class="o">.</span><span class="n">engine</span><span class="p">,</span>
+    <span class="n">trt_interpreter_result</span><span class="o">.</span><span class="n">input_names</span><span class="p">,</span>
+    <span class="n">trt_interpreter_result</span><span class="o">.</span><span class="n">output_names</span><span class="p">)</span>
 <span class="c1"># Just like all other PyTorch modules</span>
-<span class="nv">outputs</span> <span class="o">=</span> mod<span class="o">(</span>*inputs<span class="o">)</span>
-torch.save<span class="o">(</span>mod, <span class="s2">&quot;trt.pt&quot;</span><span class="o">)</span>
-<span class="nv">reload_trt_mod</span> <span class="o">=</span> torch.load<span class="o">(</span><span class="s2">&quot;trt.pt&quot;</span><span class="o">)</span>
-<span class="nv">reload_model_output</span> <span class="o">=</span> reload_trt_mod<span class="o">(</span>*inputs<span class="o">)</span>
+<span class="n">outputs</span> <span class="o">=</span> <span class="n">mod</span><span class="p">(</span><span class="o">*</span><span class="n">inputs</span><span class="p">)</span>
+<span class="n">torch</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="n">mod</span><span class="p">,</span> <span class="s2">&quot;trt.pt&quot;</span><span class="p">)</span>
+<span class="n">reload_trt_mod</span> <span class="o">=</span> <span class="n">torch</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="s2">&quot;trt.pt&quot;</span><span class="p">)</span>
+<span class="n">reload_model_output</span> <span class="o">=</span> <span class="n">reload_trt_mod</span><span class="p">(</span><span class="o">*</span><span class="n">inputs</span><span class="p">)</span>
 </pre></div>
 </div>
 <p>So far, we give a detailed explanation of major steps in convterting a PyTorch model into TensorRT engine. Users are welcome to refer to the source code for some parameters explanations. In the converting scheme, there are two important actions in it. One is acc tracer which helps us to convert a PyTorch model to acc graph. The other is FX path converter which helps to convert the acc graph’s operation to corresponding TensorRT operation and build up the TensoRT engine for it.</p>
@@ -535,26 +525,26 @@ torch.save<span class="o">(</span>mod, <span class="s2">&quot;trt.pt&quot;</span
 <li><p>acc ops only have kwargs which makes writing converter easier as we don’t need to add additional logic to find arguments in args and kwargs.</p></li>
 </ol>
 </section>
-<section id="fx2trt">
-<h2>FX2TRT<a class="headerlink" href="#fx2trt" title="Permalink to this headline">¶</a></h2>
-<p>After symbolic tracing, we have the graph representation of a PyTorch model. fx2trt leverages the power of fx.Interpreter. fx.Interpreter goes through the whole graph node by node and calls the function that node represents. fx2trt overrides the original behavior of calling the function with invoking corresponding converts for each node. Each converter function adds corresponding TensorRT layer(s).</p>
+<section id="torch-tensorrt-fx-frontend">
+<h2>Torch-TensorRT FX Frontend<a class="headerlink" href="#torch-tensorrt-fx-frontend" title="Permalink to this headline">¶</a></h2>
+<p>After symbolic tracing, we have the graph representation of a PyTorch model. The Torch-TensorRT FX Frontend leverages the power of fx.Interpreter. fx.Interpreter goes through the whole graph node by node and calls the function that node represents. fx2trt overrides the original behavior of calling the function with invoking corresponding converts for each node. Each converter function adds corresponding TensorRT layer(s).</p>
 <p>Below is an example of a converter function. The decorator is used to register this converter function with the corresponding node. In this example, we register this converter to a fx node whose target is acc_ops.sigmoid.</p>
-<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>@tensorrt_converter<span class="o">(</span>acc_ops.sigmoid<span class="o">)</span>
-def acc_ops_sigmoid<span class="o">(</span>network, target, args, kwargs, name<span class="o">)</span>:
-    <span class="s2">&quot;&quot;&quot;</span>
-<span class="s2">    network: TensorRT network. We&#39;ll be adding layers to it.</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="nd">@tensorrt_converter</span><span class="p">(</span><span class="n">acc_ops</span><span class="o">.</span><span class="n">sigmoid</span><span class="p">)</span>
+<span class="k">def</span> <span class="nf">acc_ops_sigmoid</span><span class="p">(</span><span class="n">network</span><span class="p">,</span> <span class="n">target</span><span class="p">,</span> <span class="n">args</span><span class="p">,</span> <span class="n">kwargs</span><span class="p">,</span> <span class="n">name</span><span class="p">):</span>
+    <span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">    network: TensorRT network. We&#39;ll be adding layers to it.</span>
 
-<span class="s2">    The rest arguments are attributes of fx node.</span>
-<span class="s2">    &quot;&quot;&quot;</span>
-    <span class="nv">input_val</span> <span class="o">=</span> kwargs<span class="o">[</span><span class="s1">&#39;input&#39;</span><span class="o">]</span>
+<span class="sd">    The rest arguments are attributes of fx node.</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="n">input_val</span> <span class="o">=</span> <span class="n">kwargs</span><span class="p">[</span><span class="s1">&#39;input&#39;</span><span class="p">]</span>
 
-    <span class="k">if</span> not isinstance<span class="o">(</span>input_val, trt.tensorrt.ITensor<span class="o">)</span>:
-        raise RuntimeError<span class="o">(</span>f<span class="s1">&#39;Sigmoid received input {input_val} that is not part &#39;</span>
-                        <span class="s1">&#39;of the TensorRT region!&#39;</span><span class="o">)</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">input_val</span><span class="p">,</span> <span class="n">trt</span><span class="o">.</span><span class="n">tensorrt</span><span class="o">.</span><span class="n">ITensor</span><span class="p">):</span>
+        <span class="k">raise</span> <span class="ne">RuntimeError</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Sigmoid received input </span><span class="si">{</span><span class="n">input_val</span><span class="si">}</span><span class="s1"> that is not part &#39;</span>
+                        <span class="s1">&#39;of the TensorRT region!&#39;</span><span class="p">)</span>
 
-    <span class="nv">layer</span> <span class="o">=</span> network.add_activation<span class="o">(</span><span class="nv">input</span><span class="o">=</span>input_val, <span class="nv">type</span><span class="o">=</span>trt.ActivationType.SIGMOID<span class="o">)</span>
-    layer.name <span class="o">=</span> name
-    <span class="k">return</span> layer.get_output<span class="o">(</span><span class="m">0</span><span class="o">)</span>
+    <span class="n">layer</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">add_activation</span><span class="p">(</span><span class="nb">input</span><span class="o">=</span><span class="n">input_val</span><span class="p">,</span> <span class="nb">type</span><span class="o">=</span><span class="n">trt</span><span class="o">.</span><span class="n">ActivationType</span><span class="o">.</span><span class="n">SIGMOID</span><span class="p">)</span>
+    <span class="n">layer</span><span class="o">.</span><span class="n">name</span> <span class="o">=</span> <span class="n">name</span>
+    <span class="k">return</span> <span class="n">layer</span><span class="o">.</span><span class="n">get_output</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
 </pre></div>
 </div>
 <section id="how-to-add-a-missing-op">
@@ -659,25 +649,25 @@ def acc_ops_sigmoid<span class="o">(</span>network, target, args, kwargs, name<s
 
 
              </article>
-             
+
             </div>
             <footer>
-  
-    <div class="rst-footer-buttons" role="navigation" aria-label="footer navigation">
-      
-        <a href="ptq.html" class="btn btn-neutral float-right" title="Post Training Quantization (PTQ)" accesskey="n" rel="next">Next <img src="../_static/images/chevron-right-orange.svg" class="next-page"></a>
-      
-      
-        <a href="creating_torchscript_module_in_python.html" class="btn btn-neutral" title="Creating a TorchScript Module" accesskey="p" rel="prev"><img src="../_static/images/chevron-right-orange.svg" class="previous-page"> Previous</a>
-      
-    </div>
-  
 
-  
+    <div class="rst-footer-buttons" role="navigation" aria-label="footer navigation">
+
+        <a href="ptq.html" class="btn btn-neutral float-right" title="Post Training Quantization (PTQ)" accesskey="n" rel="next">Next <img src="../_static/images/chevron-right-orange.svg" class="next-page"></a>
+
+
+        <a href="creating_torchscript_module_in_python.html" class="btn btn-neutral" title="Creating a TorchScript Module" accesskey="p" rel="prev"><img src="../_static/images/chevron-right-orange.svg" class="previous-page"> Previous</a>
+
+    </div>
+
+
+
 
     <hr>
 
-  
+
 
   <div role="contentinfo">
     <p>
@@ -685,11 +675,11 @@ def acc_ops_sigmoid<span class="o">(</span>network, target, args, kwargs, name<s
 
     </p>
   </div>
-    
+
       <div>
         Built with <a href="http://sphinx-doc.org/">Sphinx</a> using a <a href="https://github.com/rtfd/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
       </div>
-     
+
 
 </footer>
 
@@ -703,7 +693,7 @@ def acc_ops_sigmoid<span class="o">(</span>network, target, args, kwargs, name<s
 <li><a class="reference internal" href="#">Torch-TensorRT (FX Frontend) User Guide</a><ul>
 <li><a class="reference internal" href="#converting-a-pytorch-model-to-tensorrt-engine">Converting a PyTorch Model to TensorRT Engine</a></li>
 <li><a class="reference internal" href="#acc-tracer">Acc Tracer</a></li>
-<li><a class="reference internal" href="#fx2trt">FX2TRT</a><ul>
+<li><a class="reference internal" href="#torch-tensorrt-fx-frontend">Torch-TensorRT FX Frontend</a><ul>
 <li><a class="reference internal" href="#how-to-add-a-missing-op">How to Add a Missing Op</a></li>
 </ul>
 </li>
@@ -717,12 +707,12 @@ def acc_ops_sigmoid<span class="o">(</span>network, target, args, kwargs, name<s
       </section>
     </div>
 
-  
 
 
-  
 
-     
+
+
+
        <script type="text/javascript" id="documentation_options" data-url_root="../" src="../_static/documentation_options.js"></script>
          <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
          <script src="../_static/jquery.js"></script>
@@ -731,9 +721,9 @@ def acc_ops_sigmoid<span class="o">(</span>network, target, args, kwargs, name<s
          <script src="../_static/collapsible-lists/js/CollapsibleLists.compressed.js"></script>
          <script src="../_static/collapsible-lists/js/apply-collapsible-lists.js"></script>
          <script crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
-     
 
-  
+
+
 
   <script type="text/javascript" src="../_static/js/vendor/popper.min.js"></script>
   <script type="text/javascript" src="../_static/js/vendor/bootstrap.min.js"></script>
@@ -744,7 +734,7 @@ def acc_ops_sigmoid<span class="o">(</span>network, target, args, kwargs, name<s
       jQuery(function () {
           SphinxRtdTheme.Navigation.enable(true);
       });
-  </script> 
+  </script>
 
   <!-- Begin Footer -->
 
@@ -801,19 +791,43 @@ def acc_ops_sigmoid<span class="o">(</span>network, target, args, kwargs, name<s
           </ul>
         </div>
 
-        <div class="footer-links-col follow-us-col">
+        <div class="footer-links-col">
           <ul>
-            <li class="list-title">Stay Connected</li>
+            <li class="list-title">Stay up to date</li>
+            <li><a href="https://www.facebook.com/pytorch" target="_blank">Facebook</a></li>
+            <li><a href="https://twitter.com/pytorch" target="_blank">Twitter</a></li>
+            <li><a href="https://www.youtube.com/pytorch" target="_blank">YouTube</a></li>
+            <li><a href="https://www.linkedin.com/company/pytorch" target="_blank">LinkedIn</a></li>
           </ul>
-
-          <div class="footer-social-icons">
-            <a href="https://www.facebook.com/pytorch" target="_blank" class="facebook"></a>
-            <a href="https://twitter.com/pytorch" target="_blank" class="twitter"></a>
-            <a href="https://www.youtube.com/pytorch" target="_blank" class="youtube"></a>
           </div>
+
+        <div class="footer-links-col">
+          <ul>
+            <li class="list-title">PyTorch Podcasts</li>
+            <li><a href="https://open.spotify.com/show/6UzHKeiy368jKfQMKKvJY5" target="_blank">Spotify</a></li>
+            <li><a href="https://podcasts.apple.com/us/podcast/pytorch-developer-podcast/id1566080008" target="_blank">Apple</a></li>
+            <li><a href="https://www.google.com/podcasts?feed=aHR0cHM6Ly9mZWVkcy5zaW1wbGVjYXN0LmNvbS9PQjVGa0lsOA%3D%3D" target="_blank">Google</a></li>
+            <li><a href="https://music.amazon.com/podcasts/7a4e6f0e-26c2-49e9-a478-41bd244197d0/PyTorch-Developer-Podcast?" target="_blank">Amazon</a></li>
+          </ul>
+         </div>
         </div>
+
+        <div class="privacy-policy">
+          <ul>
+            <li class="privacy-policy-links"><a href="https://www.linuxfoundation.org/terms/" target="_blank">Terms</a></li>
+            <li class="privacy-policy-links">|</li>
+            <li class="privacy-policy-links"><a href="https://www.linuxfoundation.org/privacy-policy/" target="_blank">Privacy</a></li>
+          </ul>
+        </div>
+        <div class="copyright">
+        <p>© Copyright The Linux Foundation. The PyTorch Foundation is a project of The Linux Foundation.
+          For web site terms of use, trademark policy and other policies applicable to The PyTorch Foundation please see
+          <a href="www.linuxfoundation.org/policies/">www.linuxfoundation.org/policies/</a>. The PyTorch Foundation supports the PyTorch open source
+          project, which has been established as PyTorch Project a Series of LF Projects, LLC. For policies applicable to the PyTorch Project a Series of LF Projects, LLC,
+          please see <a href="www.lfprojects.org/policies/">www.lfprojects.org/policies/</a>.</p>
       </div>
-    </div>
+     </div>
+
   </footer>
 
   <div class="cookie-banner-wrapper">

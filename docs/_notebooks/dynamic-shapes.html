@@ -33,8 +33,6 @@
   <link rel="stylesheet" href="../_static/collapsible-lists/css/tree_view.css" type="text/css" />
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Torch-TensorRT Getting Started - EfficientNet-B0" href="EfficientNet-example.html" />
-    <link rel="prev" title="Torch-TensorRT Getting Started - CitriNet" href="CitriNet-example.html" />
   <!-- Google Analytics -->
 
   <!-- End Google Analytics -->
@@ -199,7 +197,7 @@
 
 
                 <div class="version">
-                  master (1.2.0a0+ffedb78)
+                  master (1.2.0)
                 </div>
 
 
@@ -229,29 +227,22 @@
 
               <p class="caption" role="heading"><span class="caption-text">Getting Started</span></p>
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="../tutorials/installation.html">Installation</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../tutorials/getting_started_with_cpp_api.html">Getting Started with C++</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../tutorials/getting_started_with_python_api.html">Using Torch-TensorRT in Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../getting_started/installation.html">Installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../getting_started/getting_started_with_python_api.html">Using Torch-TensorRT in Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../getting_started/getting_started_with_cpp_api.html">Using Torch-TensorRT in  C++</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Tutorials</span></p>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="../tutorials/creating_torchscript_module_in_python.html">Creating a TorchScript Module</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../tutorials/creating_torchscript_module_in_python.html#working-with-torchscript-in-python">Working with TorchScript in Python</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../tutorials/creating_torchscript_module_in_python.html#saving-torchscript-module-to-disk">Saving TorchScript Module to Disk</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../tutorials/getting_started_with_fx_path.html">Torch-TensorRT (FX Frontend) User Guide</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../tutorials/ptq.html">Post Training Quantization (PTQ)</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../tutorials/torchtrtc.html">torchtrtc</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../tutorials/use_from_pytorch.html">Using Torch-TensorRT Directly From PyTorch</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../tutorials/runtime.html">Deploying Torch-TensorRT Programs</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../tutorials/using_dla.html">DLA</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../tutorials/serving_torch_tensorrt_with_triton.html">Serving a Torch-TensorRT model with Triton</a></li>
-</ul>
-<p class="caption" role="heading"><span class="caption-text">Notebooks</span></p>
-<ul class="current">
-<li class="toctree-l1"><a class="reference internal" href="CitriNet-example.html">Torch-TensorRT Getting Started - CitriNet</a></li>
-<li class="toctree-l1 current"><a class="current reference internal" href="#">Torch-TensorRT - Using Dynamic Shapes</a></li>
-<li class="toctree-l1"><a class="reference internal" href="EfficientNet-example.html">Torch-TensorRT Getting Started - EfficientNet-B0</a></li>
-<li class="toctree-l1"><a class="reference internal" href="Hugging-Face-BERT.html">Masked Language Modeling (MLM) with Hugging Face BERT Transformer</a></li>
-<li class="toctree-l1"><a class="reference internal" href="lenet-getting-started.html">Torch-TensorRT Getting Started - LeNet</a></li>
-<li class="toctree-l1"><a class="reference internal" href="Resnet50-example.html">Torch-TensorRT Getting Started - ResNet 50</a></li>
-<li class="toctree-l1"><a class="reference internal" href="ssd-object-detection-demo.html">Object Detection with Torch-TensorRT (SSD)</a></li>
-<li class="toctree-l1"><a class="reference internal" href="vgg-qat.html">Deploying Quantization Aware Trained models in INT8 using Torch-TensorRT</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../tutorials/use_from_pytorch.html">Using Torch-TensorRT Directly From PyTorch</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../tutorials/using_dla.html">DLA</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../tutorials/notebooks.html">Example notebooks</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Python API Documenation</span></p>
 <ul>
@@ -259,6 +250,7 @@
 <li class="toctree-l1"><a class="reference internal" href="../py_api/logging.html">torch_tensorrt.logging</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../py_api/ptq.html">torch_tensorrt.ptq</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../py_api/ts.html">torch_tensorrt.ts</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../py_api/fx.html">torch_tensorrt.fx</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">C++ API Documenation</span></p>
 <ul>
@@ -267,6 +259,10 @@
 <li class="toctree-l1"><a class="reference internal" href="../_cpp_api/namespace_torch_tensorrt__logging.html">Namespace torch_tensorrt::logging</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../_cpp_api/namespace_torch_tensorrt__torchscript.html">Namespace torch_tensorrt::torchscript</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../_cpp_api/namespace_torch_tensorrt__ptq.html">Namespace torch_tensorrt::ptq</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">CLI Documenation</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../cli/torchtrtc.html">torchtrtc</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Contributor Documentation</span></p>
 <ul>
@@ -601,7 +597,7 @@ div.rendered_html tbody tr:hover {
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[1]:
 </pre></div>
 </div>
-<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span># Copyright 2022 NVIDIA Corporation. All Rights Reserved.
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span># Copyright 2020 NVIDIA Corporation. All Rights Reserved.
 #
 # Licensed under the Apache License, Version 2.0 (the &quot;License&quot;);
 # you may not use this file except in compliance with the License.
@@ -618,30 +614,13 @@ div.rendered_html tbody tr:hover {
 </pre></div>
 </div>
 </div>
-<p><img alt="195ac3794a674b1a8c327ebde46a3be4" class="no-scaled-link" src="http://developer.download.nvidia.com/notebooks/dlsw-notebooks/tensorrt_torchtrt_dynamic_shapes/nvidia_logo.png" style="width: 90px;" /></p>
 <section id="Torch-TensorRT---Using-Dynamic-Shapes">
 <h1>Torch-TensorRT - Using Dynamic Shapes<a class="headerlink" href="#Torch-TensorRT---Using-Dynamic-Shapes" title="Permalink to this headline">¶</a></h1>
-<p>Torch-TensorRT is a compiler for PyTorch/TorchScript, targeting NVIDIA GPUs via NVIDIA’s TensorRT Deep Learning Optimizer and Runtime. Unlike PyTorch’s Just-In-Time (JIT) compiler, Torch-TensorRT is an Ahead-of-Time (AOT) compiler, meaning that before you deploy your TorchScript code, you go through an explicit compile step to convert a standard TorchScript program into a module targeting a TensorRT engine. Torch-TensorRT operates as a PyTorch extension and compiles modules that integrate into
-the JIT runtime seamlessly. After compilation, using the optimized graph should feel no different than running a TorchScript module. You also have access to TensorRT’s suite of configurations at compile-time, so you are able to specify operating precision (FP32/FP16/INT8) and other settings for your module.</p>
-<p>We highly encourage users to run this notebook using our NVIDIA’s <a class="reference external" href="https://catalog.ngc.nvidia.com/orgs/nvidia/containers/pytorch">PyTorch container</a>. It comes packaged with a host of NVIDIA libraries and optimizations to widely used third-party libraries. In addition, this container is tested and updated on a monthly cadence!</p>
-<p>This notebook has the following sections: 1. <a class="reference external" href="#1">TL;DR Explanation</a> 2. <a class="reference external" href="#2">Setting up the model</a> 3. <a class="reference external" href="#3">Working with Dynamic shapes in Torch TRT</a></p>
-<section id="TL;DR-Explanation">
-<h2>TL;DR Explanation<a class="headerlink" href="#TL;DR-Explanation" title="Permalink to this headline">¶</a></h2>
-<p>Making use of Dynamic Shaped Tensors in Torch TensorRT is quite simple. Let’s say you are using the <code class="docutils literal notranslate"><span class="pre">torch_tensorrt.compile(...)</span></code> function to compile a torchscript module.</p>
-<p>One of the <code class="docutils literal notranslate"><span class="pre">args</span></code> in this function in this function is <code class="docutils literal notranslate"><span class="pre">input</span></code>: which defines an input to a module in terms of expected shape, data type and tensor format: <code class="docutils literal notranslate"><span class="pre">torch_tensorrt.Input</span></code>.</p>
-<p>For the purposes of this walkthrough we just need three <code class="docutils literal notranslate"><span class="pre">kwargs</span></code>: <code class="docutils literal notranslate"><span class="pre">min_shape</span></code>, <code class="docutils literal notranslate"><span class="pre">opt_shape</span></code> and <code class="docutils literal notranslate"><span class="pre">max_shape</span></code>.</p>
-<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>...
-torch_tensorrt.Input(
-        min_shape=(1, 224, 224, 3),
-        opt_shape=(1, 512, 512, 3),
-        max_shape=(1, 1024, 1024, 3),
-        dtype=torch.int32
-        format=torch.channel_last
-    )
-...
-</pre></div>
-</div>
-<p>In this example, we are going to use a simple ResNet model to demonstrate the use of the API. We will be using different batch sizes in the example, but you can use the same method to alter any of the dimensions of the tensor.</p>
+<p>Torch-TensorRT is a compiler for PyTorch/TorchScript, targeting NVIDIA GPUs via NVIDIA’s TensorRT Deep Learning Optimizer and Runtime. Unlike PyTorch’s Just-In-Time (JIT) compiler, Torch-TensorRT is an Ahead-of-Time (AOT) compiler, meaning that before you deploy your TorchScript code, you go through an explicit compile step to convert a standard TorchScript program into an module targeting a TensorRT engine. Torch-TensorRT operates as a PyTorch extention and compiles modules that integrate into
+the JIT runtime seamlessly. After compilation using the optimized graph should feel no different than running a TorchScript module. You also have access to TensorRT’s suite of configurations at compile time, so you are able to specify operating precision (FP32/FP16/INT8) and other settings for your module.</p>
+<p>We highly encorage users to use our NVIDIA’s <a class="reference external" href="https://catalog.ngc.nvidia.com/orgs/nvidia/containers/pytorch">PyTorch container</a> to run this notebook. It comes packaged with a host of NVIDIA libraries and optimizations to widely used third party libraries. This container is tested and updated on a monthly cadence!</p>
+<p>This notebook has the following sections: 1. <a class="reference external" href="#1">TL;DR Explanation</a> 1. <a class="reference external" href="#2">Setting up the model</a> 1. <a class="reference external" href="#3">Working with Dynamic shapes in Torch TRT</a></p>
+<p>torch_tensorrt.Input( min_shape=(1, 224, 224, 3), opt_shape=(1, 512, 512, 3), max_shape=(1, 1024, 1024, 3), dtype=torch.int32 format=torch.channel_last ) … ``` In this example, we are going to use a simple ResNet model to demonstrate the use of the API. We will be using different batch sizes in the example, but you can use the same method to alter any of the dimensions of the tensor.</p>
 <div class="nbinput docutils container">
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[2]:
 </pre></div>
@@ -743,7 +722,7 @@ Requirement already satisfied: executing in /opt/conda/lib/python3.8/site-packag
 <span class="ansi-yellow-fg">WARNING: Running pip as the &#39;root&#39; user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv</span>
 </pre></div></div>
 </div>
-</section>
+<hr class="docutils" />
 <section id="Setting-up-the-model">
 <h2>Setting up the model<a class="headerlink" href="#Setting-up-the-model" title="Permalink to this headline">¶</a></h2>
 <p>In this section, we will: * Get sample data. * Download model from torch hub. * Build simple utility functions</p>
@@ -1144,7 +1123,7 @@ def benchmark(model, input_shape=(1024, 1, 224, 224), dtype=&#39;fp32&#39;, nwar
 </pre></div>
 </div>
 </div>
-<p>Let’s test our util functions on the model we have set up, starting with simple predictions.</p>
+<p>Let’s test our util functions on the model we have set up, starting with simple predictions</p>
 <div class="nbinput docutils container">
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[7]:
 </pre></div>
@@ -1292,12 +1271,13 @@ Average batch time: 6.40 ms
 </div>
 <p>With the baseline ready, we can proceed to the section working discussing dynamic shapes!</p>
 </section>
+<hr class="docutils" />
 <section id="Working-with-Dynamic-shapes-in-Torch-TRT">
 <h2>Working with Dynamic shapes in Torch TRT<a class="headerlink" href="#Working-with-Dynamic-shapes-in-Torch-TRT" title="Permalink to this headline">¶</a></h2>
-<p>Enabling “Dynamic Shaped” tensors to be used is essentially enabling the ability to defer defining the shape of tensors until run-time. Torch TensorRT simply leverages TensorRT’s Dynamic shape support. You can read more about TensorRT’s implementation in the <a class="reference external" href="https://docs.nvidia.com/deeplearning/tensorrt/developer-guide/index.html#work_dynamic_shapes">TensorRT Documentation</a>.</p>
-<p>To make use of dynamic shapes, you need to provide three shapes: * <code class="docutils literal notranslate"><span class="pre">min_shape</span></code>: The minimum size of the tensor considered for optimizations. * <code class="docutils literal notranslate"><span class="pre">opt_shape</span></code>: The optimizations will be done in an effort to maximize performance for this shape. * <code class="docutils literal notranslate"><span class="pre">max_shape</span></code>: The maximum size of the tensor considered for optimizations.</p>
-<p>Generally, users can expect the best performance within the specified ranges. Performance for other shapes maybe be lower for other shapes (depending on the model ops and GPU used)</p>
-<p>In the following example, we will showcase varying batch sizes, which is the zeroth dimension of our input tensors. As Convolution operations require that the channel dimension be a build-time constant, we won’t be changing the sizes of other channels in this example, but for models which contain ops conducive to changes in other channels, this functionality can be freely used.</p>
+<p>Enabling “Dynamic Shaped” tensors to be used is essentially enabling the ability to defer defining the shape of tensors until runetime. Torch TensorRT simply leverages TensorRT’s Dynamic shape support. You can read more about TensorRT’s implementation in the <a class="reference external" href="https://docs.nvidia.com/deeplearning/tensorrt/developer-guide/index.html#work_dynamic_shapes">TensorRT Documentation</a>.</p>
+<p>To make use of dynamic shapes, you need to provide three shapes: * <code class="docutils literal notranslate"><span class="pre">min_shape</span></code>: The minimum size of the tensor considered for optimizations. * <code class="docutils literal notranslate"><span class="pre">opt_shape</span></code>: The optimizations will be done with an effort to maximize performance for this shape. * <code class="docutils literal notranslate"><span class="pre">min_shape</span></code>: The maximum size of the tensor considered for optimizations.</p>
+<p>Generally, users can expect best performance within the specified ranges. Performance for other shapes may be be lower for other shapes (depending on the model ops and GPU used)</p>
+<p>In the following example, we will showcase varing batch size, which is the zeroth dimension of our input tensors. As Convolution operations require that the channel dimension be a build-time constant, we won’t be changing sizes of other channels in this example, but for models which contain ops conducive to changes in other channels, this functionality can be freely used.</p>
 <div class="nbinput docutils container">
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[11]:
 </pre></div>
@@ -1456,15 +1436,6 @@ Average batch time: 12.57 ms
             </div>
             <footer>
 
-    <div class="rst-footer-buttons" role="navigation" aria-label="footer navigation">
-
-        <a href="EfficientNet-example.html" class="btn btn-neutral float-right" title="Torch-TensorRT Getting Started - EfficientNet-B0" accesskey="n" rel="next">Next <img src="../_static/images/chevron-right-orange.svg" class="next-page"></a>
-
-
-        <a href="CitriNet-example.html" class="btn btn-neutral" title="Torch-TensorRT Getting Started - CitriNet" accesskey="p" rel="prev"><img src="../_static/images/chevron-right-orange.svg" class="previous-page"> Previous</a>
-
-    </div>
-
 
 
 
@@ -1494,7 +1465,6 @@ Average batch time: 12.57 ms
             <div class="pytorch-side-scroll" id="pytorch-side-scroll-right">
               <ul>
 <li><a class="reference internal" href="#">Torch-TensorRT - Using Dynamic Shapes</a><ul>
-<li><a class="reference internal" href="#TL;DR-Explanation">TL;DR Explanation</a></li>
 <li><a class="reference internal" href="#Setting-up-the-model">Setting up the model</a><ul>
 <li><a class="reference internal" href="#Getting-sample-data">Getting sample data</a></li>
 <li><a class="reference internal" href="#Download-model-from-torch-hub.">Download model from torch hub.</a></li>
@@ -1600,19 +1570,43 @@ Average batch time: 12.57 ms
           </ul>
         </div>
 
-        <div class="footer-links-col follow-us-col">
+        <div class="footer-links-col">
           <ul>
-            <li class="list-title">Stay Connected</li>
+            <li class="list-title">Stay up to date</li>
+            <li><a href="https://www.facebook.com/pytorch" target="_blank">Facebook</a></li>
+            <li><a href="https://twitter.com/pytorch" target="_blank">Twitter</a></li>
+            <li><a href="https://www.youtube.com/pytorch" target="_blank">YouTube</a></li>
+            <li><a href="https://www.linkedin.com/company/pytorch" target="_blank">LinkedIn</a></li>
           </ul>
-
-          <div class="footer-social-icons">
-            <a href="https://www.facebook.com/pytorch" target="_blank" class="facebook"></a>
-            <a href="https://twitter.com/pytorch" target="_blank" class="twitter"></a>
-            <a href="https://www.youtube.com/pytorch" target="_blank" class="youtube"></a>
           </div>
+
+        <div class="footer-links-col">
+          <ul>
+            <li class="list-title">PyTorch Podcasts</li>
+            <li><a href="https://open.spotify.com/show/6UzHKeiy368jKfQMKKvJY5" target="_blank">Spotify</a></li>
+            <li><a href="https://podcasts.apple.com/us/podcast/pytorch-developer-podcast/id1566080008" target="_blank">Apple</a></li>
+            <li><a href="https://www.google.com/podcasts?feed=aHR0cHM6Ly9mZWVkcy5zaW1wbGVjYXN0LmNvbS9PQjVGa0lsOA%3D%3D" target="_blank">Google</a></li>
+            <li><a href="https://music.amazon.com/podcasts/7a4e6f0e-26c2-49e9-a478-41bd244197d0/PyTorch-Developer-Podcast?" target="_blank">Amazon</a></li>
+          </ul>
+         </div>
         </div>
+
+        <div class="privacy-policy">
+          <ul>
+            <li class="privacy-policy-links"><a href="https://www.linuxfoundation.org/terms/" target="_blank">Terms</a></li>
+            <li class="privacy-policy-links">|</li>
+            <li class="privacy-policy-links"><a href="https://www.linuxfoundation.org/privacy-policy/" target="_blank">Privacy</a></li>
+          </ul>
+        </div>
+        <div class="copyright">
+        <p>© Copyright The Linux Foundation. The PyTorch Foundation is a project of The Linux Foundation.
+          For web site terms of use, trademark policy and other policies applicable to The PyTorch Foundation please see
+          <a href="www.linuxfoundation.org/policies/">www.linuxfoundation.org/policies/</a>. The PyTorch Foundation supports the PyTorch open source
+          project, which has been established as PyTorch Project a Series of LF Projects, LLC. For policies applicable to the PyTorch Project a Series of LF Projects, LLC,
+          please see <a href="www.lfprojects.org/policies/">www.lfprojects.org/policies/</a>.</p>
       </div>
-    </div>
+     </div>
+
   </footer>
 
   <div class="cookie-banner-wrapper">
