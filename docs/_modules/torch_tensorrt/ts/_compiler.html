@@ -6,24 +6,24 @@
 <!--[if gt IE 8]><!--> <html class="no-js" lang="en" > <!--<![endif]-->
 <head>
   <meta charset="utf-8">
-  
+
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
+
   <title>torch_tensorrt.ts._compiler &mdash; Torch-TensorRT master documentation</title>
-  
 
-  
-  
-  
-  
 
-  
 
-  
-  
-    
 
-  
+
+
+
+
+
+
+
+
+
+
 
   <link rel="stylesheet" href="../../../_static/css/theme.css" type="text/css" />
   <!-- <link rel="stylesheet" href="../../../_static/pygments.css" type="text/css" /> -->
@@ -33,11 +33,11 @@
     <link rel="index" title="Index" href="../../../genindex.html" />
     <link rel="search" title="Search" href="../../../search.html" />
   <!-- Google Analytics -->
-  
-  <!-- End Google Analytics -->
-  
 
-  
+  <!-- End Google Analytics -->
+
+
+
   <script src="../../../_static/js/modernizr.min.js"></script>
 
   <!-- Preload the theme fonts -->
@@ -193,9 +193,9 @@
 
 <body class="pytorch-body">
 
-   
 
-    
+
+
 
     <div class="table-of-contents-link-wrapper">
       <span>Table of Contents</span>
@@ -206,21 +206,21 @@
       <div class="pytorch-side-scroll">
         <div class="pytorch-menu pytorch-menu-vertical" data-spy="affix" role="navigation" aria-label="main navigation">
           <div class="pytorch-left-menu-search">
-            
 
-            
-              
-              
+
+
+
+
                 <div class="version">
-                  master (1.3.0a0+8ed2ae7)
+                  master (1.3.0)
                 </div>
-              
-            
-
-            
 
 
-  
+
+
+
+
+
 
 
 <div role="search">
@@ -231,15 +231,15 @@
   </form>
 </div>
 
-            
+
           </div>
 
-          
-            
-            
-              
-            
-            
+
+
+
+
+
+
               <p class="caption" role="heading"><span class="caption-text">Getting Started</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="../../../getting_started/installation.html">Installation</a></li>
@@ -290,8 +290,8 @@
 <li class="toctree-l1"><a class="reference internal" href="../../../indices/supported_ops.html">Operators Supported</a></li>
 </ul>
 
-            
-          
+
+
         </div>
       </div>
     </nav>
@@ -299,7 +299,7 @@
     <div class="pytorch-container">
       <div class="pytorch-page-level-bar" id="pytorch-page-level-bar">
         <div class="pytorch-breadcrumbs-wrapper">
-          
+
 
 
 
@@ -318,28 +318,28 @@
 <div role="navigation" aria-label="breadcrumbs navigation">
 
   <ul class="pytorch-breadcrumbs">
-    
+
       <li>
         <a href="../../../index.html">
-          
+
             Docs
-          
+
         </a> &gt;
       </li>
 
-        
+
           <li><a href="../../index.html">Module code</a> &gt;</li>
-        
+
       <li>torch_tensorrt.ts._compiler</li>
-    
-    
+
+
       <li class="pytorch-breadcrumbs-aside">
-        
+
       </li>
-    
+
   </ul>
 
-  
+
 </div>
         </div>
 
@@ -351,13 +351,13 @@
       <section data-toggle="wy-nav-shift" id="pytorch-content-wrap" class="pytorch-content-wrap">
         <div class="pytorch-content-left">
 
-        
-          
+
+
           <div class="rst-content">
-          
+
             <div role="main" class="main-content" itemscope="itemscope" itemtype="http://schema.org/Article">
              <article itemprop="articleBody" id="pytorch-article" class="pytorch-article">
-              
+
   <h1>Source code for torch_tensorrt.ts._compiler</h1><div class="highlight"><pre>
 <span></span><span class="kn">from</span> <span class="nn">typing</span> <span class="kn">import</span> <span class="n">List</span><span class="p">,</span> <span class="n">Dict</span><span class="p">,</span> <span class="n">Any</span>
 <span class="kn">import</span> <span class="nn">torch</span>
@@ -501,7 +501,7 @@
 
 <div class="viewcode-block" id="convert_method_to_trt_engine"><a class="viewcode-back" href="../../../py_api/ts.html#torch_tensorrt.ts.convert_method_to_trt_engine">[docs]</a><span class="k">def</span> <span class="nf">convert_method_to_trt_engine</span><span class="p">(</span>
     <span class="n">module</span><span class="p">:</span> <span class="n">torch</span><span class="o">.</span><span class="n">jit</span><span class="o">.</span><span class="n">ScriptModule</span><span class="p">,</span>
-    <span class="n">method_name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
+    <span class="n">method_name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">&quot;forward&quot;</span><span class="p">,</span>
     <span class="n">inputs</span><span class="o">=</span><span class="p">[],</span>
     <span class="n">device</span><span class="o">=</span><span class="n">Device</span><span class="o">.</span><span class="n">_current_device</span><span class="p">(),</span>
     <span class="n">disable_tf32</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>
@@ -517,7 +517,7 @@
     <span class="n">dla_global_dram_size</span><span class="o">=</span><span class="mi">536870912</span><span class="p">,</span>
     <span class="n">truncate_long_and_double</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>
     <span class="n">calibrator</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span>
-<span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytearray</span><span class="p">:</span>
     <span class="sd">&quot;&quot;&quot;Convert a TorchScript module method to a serialized TensorRT engine</span>
 
 <span class="sd">    Converts a specified method of a module to a serialized TensorRT engine given a dictionary of conversion settings</span>
@@ -577,7 +577,7 @@
 <span class="sd">        calibrator (Union(torch_tensorrt._C.IInt8Calibrator, tensorrt.IInt8Calibrator)): Calibrator object which will provide data to the PTQ system for INT8 Calibration</span>
 
 <span class="sd">    Returns:</span>
-<span class="sd">        bytes: Serialized TensorRT engine, can either be saved to a file or deserialized via TensorRT APIs</span>
+<span class="sd">        bytearray: Serialized TensorRT engine, can either be saved to a file or deserialized via TensorRT APIs</span>
 <span class="sd">    &quot;&quot;&quot;</span>
     <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">module</span><span class="p">,</span> <span class="n">torch</span><span class="o">.</span><span class="n">jit</span><span class="o">.</span><span class="n">ScriptFunction</span><span class="p">):</span>
         <span class="k">raise</span> <span class="ne">TypeError</span><span class="p">(</span>
@@ -599,13 +599,24 @@
         <span class="s2">&quot;truncate_long_and_double&quot;</span><span class="p">:</span> <span class="n">truncate_long_and_double</span><span class="p">,</span>
     <span class="p">}</span>
 
-    <span class="k">return</span> <span class="n">_C</span><span class="o">.</span><span class="n">convert_graph_to_trt_engine</span><span class="p">(</span>
+    <span class="n">engine_str</span> <span class="o">=</span> <span class="n">_C</span><span class="o">.</span><span class="n">convert_graph_to_trt_engine</span><span class="p">(</span>
         <span class="n">module</span><span class="o">.</span><span class="n">_c</span><span class="p">,</span> <span class="n">method_name</span><span class="p">,</span> <span class="n">_parse_compile_spec</span><span class="p">(</span><span class="n">compile_spec</span><span class="p">)</span>
-    <span class="p">)</span></div>
+    <span class="p">)</span>
+
+    <span class="kn">import</span> <span class="nn">io</span>
+
+    <span class="k">with</span> <span class="n">io</span><span class="o">.</span><span class="n">BytesIO</span><span class="p">()</span> <span class="k">as</span> <span class="n">engine_bytes</span><span class="p">:</span>
+        <span class="n">engine_bytes</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">engine_str</span><span class="p">)</span>
+        <span class="n">engine_bytearray</span> <span class="o">=</span> <span class="n">engine_bytes</span><span class="o">.</span><span class="n">getvalue</span><span class="p">()</span>
+
+    <span class="k">return</span> <span class="n">engine_bytearray</span></div>
 
 
 <div class="viewcode-block" id="embed_engine_in_new_module"><a class="viewcode-back" href="../../../py_api/ts.html#torch_tensorrt.ts.embed_engine_in_new_module">[docs]</a><span class="k">def</span> <span class="nf">embed_engine_in_new_module</span><span class="p">(</span>
-    <span class="n">serialized_engine</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">device</span><span class="o">=</span><span class="n">Device</span><span class="o">.</span><span class="n">_current_device</span><span class="p">()</span>
+    <span class="n">serialized_engine</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span>
+    <span class="n">device</span><span class="p">:</span> <span class="n">Device</span> <span class="o">=</span> <span class="n">Device</span><span class="o">.</span><span class="n">_current_device</span><span class="p">(),</span>
+    <span class="n">input_binding_names</span><span class="p">:</span> <span class="n">List</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="p">[],</span>
+    <span class="n">output_binding_names</span><span class="p">:</span> <span class="n">List</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="p">[],</span>
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="n">torch</span><span class="o">.</span><span class="n">jit</span><span class="o">.</span><span class="n">ScriptModule</span><span class="p">:</span>
     <span class="sd">&quot;&quot;&quot;Takes a pre-built serialized TensorRT engine and embeds it within a TorchScript module</span>
 
@@ -614,7 +625,7 @@
 
 <span class="sd">        forward(Tensor[]) -&gt; Tensor[]</span>
 
-<span class="sd">    TensorRT bindings must have names with the following format:</span>
+<span class="sd">    TensorRT bindings either be explicitly specified using ``[in/out]put_binding_names`` or have names with the following format:</span>
 <span class="sd">      - [symbol].[index in input / output array]</span>
 <span class="sd">      ex.</span>
 <span class="sd">      - [x.0, x.1, x.2] -&gt; [y.0]</span>
@@ -626,15 +637,23 @@
 
 <span class="sd">    Keyword Arguments:</span>
 <span class="sd">        device (Union(torch_tensorrt.Device, torch.device, dict)): Target device to run engine on. Must be compatible with engine provided. Default: Current active device</span>
-
+<span class="sd">        input_binding_names (List[str]): List of names of TensorRT bindings in order to be passed to the encompassing PyTorch module</span>
+<span class="sd">        output_binding_names (List[str]): List of names of TensorRT bindings in order that should be returned from the encompassing PyTorch module</span>
 <span class="sd">    Returns:</span>
 <span class="sd">        torch.jit.ScriptModule: New TorchScript module with engine embedded</span>
 <span class="sd">    &quot;&quot;&quot;</span>
-    <span class="n">cpp_mod</span> <span class="o">=</span> <span class="n">_C</span><span class="o">.</span><span class="n">embed_engine_in_new_module</span><span class="p">(</span><span class="n">serialized_engine</span><span class="p">,</span> <span class="n">_parse_device</span><span class="p">(</span><span class="n">device</span><span class="p">))</span>
+    <span class="n">cpp_mod</span> <span class="o">=</span> <span class="n">_C</span><span class="o">.</span><span class="n">embed_engine_in_new_module</span><span class="p">(</span>
+        <span class="n">serialized_engine</span><span class="p">,</span>
+        <span class="n">_parse_device</span><span class="p">(</span><span class="n">device</span><span class="p">),</span>
+        <span class="n">input_binding_names</span><span class="p">,</span>
+        <span class="n">output_binding_names</span><span class="p">,</span>
+    <span class="p">)</span>
     <span class="k">return</span> <span class="n">torch</span><span class="o">.</span><span class="n">jit</span><span class="o">.</span><span class="n">_recursive</span><span class="o">.</span><span class="n">wrap_cpp_module</span><span class="p">(</span><span class="n">cpp_mod</span><span class="p">)</span></div>
 
 
-<div class="viewcode-block" id="check_method_op_support"><a class="viewcode-back" href="../../../py_api/ts.html#torch_tensorrt.ts.check_method_op_support">[docs]</a><span class="k">def</span> <span class="nf">check_method_op_support</span><span class="p">(</span><span class="n">module</span><span class="p">:</span> <span class="n">torch</span><span class="o">.</span><span class="n">jit</span><span class="o">.</span><span class="n">ScriptModule</span><span class="p">,</span> <span class="n">method_name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+<div class="viewcode-block" id="check_method_op_support"><a class="viewcode-back" href="../../../py_api/ts.html#torch_tensorrt.ts.check_method_op_support">[docs]</a><span class="k">def</span> <span class="nf">check_method_op_support</span><span class="p">(</span>
+    <span class="n">module</span><span class="p">:</span> <span class="n">torch</span><span class="o">.</span><span class="n">jit</span><span class="o">.</span><span class="n">ScriptModule</span><span class="p">,</span> <span class="n">method_name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">&quot;forward&quot;</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
     <span class="sd">&quot;&quot;&quot;Checks to see if a method is fully supported by torch_tensorrt</span>
 
 <span class="sd">    Checks if a method of a TorchScript module can be compiled by torch_tensorrt, if not, a list of operators</span>
@@ -652,16 +671,16 @@
 </pre></div>
 
              </article>
-             
+
             </div>
             <footer>
-  
 
-  
+
+
 
     <hr>
 
-  
+
 
   <div role="contentinfo">
     <p>
@@ -669,11 +688,11 @@
 
     </p>
   </div>
-    
+
       <div>
         Built with <a href="http://sphinx-doc.org/">Sphinx</a> using a <a href="https://github.com/rtfd/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
       </div>
-     
+
 
 </footer>
 
@@ -683,19 +702,19 @@
         <div class="pytorch-content-right" id="pytorch-content-right">
           <div class="pytorch-right-menu" id="pytorch-right-menu">
             <div class="pytorch-side-scroll" id="pytorch-side-scroll-right">
-              
+
             </div>
           </div>
         </div>
       </section>
     </div>
 
-  
 
 
-  
 
-     
+
+
+
        <script type="text/javascript" id="documentation_options" data-url_root="../../../" src="../../../_static/documentation_options.js"></script>
          <script data-url_root="../../../" id="documentation_options" src="../../../_static/documentation_options.js"></script>
          <script src="../../../_static/jquery.js"></script>
@@ -704,9 +723,9 @@
          <script src="../../../_static/collapsible-lists/js/CollapsibleLists.compressed.js"></script>
          <script src="../../../_static/collapsible-lists/js/apply-collapsible-lists.js"></script>
          <script crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
-     
 
-  
+
+
 
   <script type="text/javascript" src="../../../_static/js/vendor/popper.min.js"></script>
   <script type="text/javascript" src="../../../_static/js/vendor/bootstrap.min.js"></script>
@@ -717,7 +736,7 @@
       jQuery(function () {
           SphinxRtdTheme.Navigation.enable(true);
       });
-  </script> 
+  </script>
 
   <!-- Begin Footer -->
 
@@ -781,7 +800,7 @@
             <li><a href="https://twitter.com/pytorch" target="_blank">Twitter</a></li>
             <li><a href="https://www.youtube.com/pytorch" target="_blank">YouTube</a></li>
             <li><a href="https://www.linkedin.com/company/pytorch" target="_blank">LinkedIn</a></li>
-          </ul>  
+          </ul>
           </div>
 
         <div class="footer-links-col">
@@ -794,7 +813,7 @@
           </ul>
          </div>
         </div>
-        
+
         <div class="privacy-policy">
           <ul>
             <li class="privacy-policy-links"><a href="https://www.linuxfoundation.org/terms/" target="_blank">Terms</a></li>
@@ -844,7 +863,7 @@
           <li>
             <a href="https://pytorch.org/ecosystem">Ecosystem</a>
           </li>
-            
+
           <li>
             <a href="https://pytorch.org/mobile">Mobile</a>
           </li>
@@ -906,7 +925,7 @@
           <li class="resources-mobile-menu-title">
             Resources
           </li>
-            
+
            <ul class="resources-mobile-menu-items">
 
             <li>
